@@ -37,6 +37,10 @@
     "km": "ម៉ឺនុយមេ",
     "en": "Main"
   },
+  "darkMode": {
+    "km": "របៀបងងឹត",
+    "en": "Dark mode"
+  },
   "watchLatest": {
     "km": "មើលវីដេអូចុងក្រោយ",
     "en": "Watch the latest video"
