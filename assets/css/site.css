@@ -54,7 +54,9 @@ h2.eyebrow{font-size:.95rem;letter-spacing:0;line-height:1.5}
 /* Header */
 .site-header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:3}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
-.brand{display:inline-block;padding-block:6px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:22px;letter-spacing:-1.4px;line-height:.95;color:var(--red);text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;padding-block:6px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:21px;letter-spacing:-1px;line-height:.95;color:var(--ink);text-decoration:none}
+.brand .mark{width:44px;height:44px;flex:none}
+.brand .dot{color:var(--red)}
 .nav{display:flex;gap:clamp(6px,2vw,28px);flex-wrap:wrap}
 .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px;text-decoration:none;font-weight:700;border-bottom:3px solid transparent}
 .nav a[aria-current]{border-color:var(--red)}
@@ -142,7 +144,9 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
 /* Footer and feedback */
 .site-footer{border-top:1px solid var(--line);margin-top:40px}
 .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;padding-block:20px;color:var(--muted)}
-.foot .brand{font-size:18px}
+.foot>div:first-child{display:flex;align-items:center;gap:10px}
+.foot .brand{font-size:17px;gap:8px;letter-spacing:-.4px}
+.foot .brand .mark{width:26px;height:26px}
 .foot .links{margin:0}
 .foot .links a{display:inline-flex;align-items:center;min-height:44px}
 dialog{max-width:min(540px,92vw);border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:24px}

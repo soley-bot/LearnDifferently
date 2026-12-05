@@ -70,6 +70,23 @@ rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 cpSync(join(root, "assets"), join(out, "assets"), { recursive: true });
 cpSync(join(root, "admin"), join(out, "admin"), { recursive: true });
+// Browsers and search engines ask for /favicon.ico even without a <link>.
+cpSync(join(root, "assets/icons/favicon.ico"), join(out, "favicon.ico"));
+// Web app manifest: name and icons for "Add to home screen".
+writeFileSync(join(out, "site.webmanifest"), JSON.stringify({
+  name: content.site.name,
+  short_name: content.site.name,
+  start_url: base + "/",
+  scope: base + "/",
+  display: "browser",
+  background_color: "#faf7f1",
+  theme_color: "#faf7f1",
+  icons: [
+    { src: base + "/assets/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+    { src: base + "/assets/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    { src: base + "/assets/icons/icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" }
+  ]
+}, null, 2) + "\n");
 
 const ctx = createContext({ content, root, base, siteUrl: origin });
 ctx.socialLinks = socialLinks(ctx);
@@ -182,7 +199,7 @@ console.log(`Built ${pages.length} pages into dist/${content.site.preview ? " (p
 
 // ---------- Preview server ----------
 if (process.argv.includes("--serve")) {
-  const types = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".webp": "image/webp", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".woff2": "font/woff2", ".xml": "application/xml", ".txt": "text/plain" };
+  const types = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".webp": "image/webp", ".jpg": "image/jpeg", ".svg": "image/svg+xml", ".png": "image/png", ".ico": "image/x-icon", ".webmanifest": "application/manifest+json", ".woff2": "font/woff2", ".xml": "application/xml", ".txt": "text/plain" };
   const port = Number(process.env.PORT) || 8080;
   createServer((req, res) => {
     let path = decodeURIComponent(new URL(req.url, "http://x").pathname);
