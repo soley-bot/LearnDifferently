@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice · Learn Differently</title>
+<meta name="description" content="Try the idea from the episode: write a short answer, compare it with an example, and come back to it later.">
+<meta name="theme-color" content="#F5F1E8">
+<meta property="og:title" content="Practice · Learn Differently">
+<meta property="og:description" content="Try the idea from the episode: write a short answer, compare it with an example, and come back to it later.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Learn Differently, home">
+      <span class="wordmark"><span>Learn</span><span>Differently.</span></span>
+      <span class="km" lang="km">រៀនបែបថ្មី</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="episode-01.html">Episodes</a>
+      <a href="practice-hub.html">Practice</a>
+      <a href="progress.html">My progress</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section style="padding-top:32px">
+  <div class="wrap narrow practice-shell" data-practice>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <a href="practice-hub.html" class="note" style="text-decoration:none">← All activities</a>
+      <div class="progress-dots" aria-live="polite"><span></span><span></span><span></span><b data-step-label style="margin-left:6px">Write your answer</b></div>
+    </div>
+
+    <!-- Step 1: write -->
+    <div id="step-write">
+      <div class="card prompt-card">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+          <span class="tag" data-a-skill>Speaking &amp; writing</span>
+          <a class="tag tag-ink" data-a-ep href="episode-01.html" style="text-decoration:none">EP01</a>
+        </div>
+        <h1 style="font-size:clamp(1.7rem,4vw,2.4rem)" data-a-title>Read one part, use it once</h1>
+        <p class="km" lang="km" data-a-prompt-km></p>
+        <p style="font-size:1.1rem" data-a-prompt></p>
+        <button type="button" class="btn btn-ghost" style="min-height:40px;padding:8px 16px;font-size:.9rem" data-toggle-scene aria-expanded="false" aria-controls="scene-box">Reopen the scene</button>
+        <div id="scene-box" class="callout" data-scene hidden style="margin-top:16px">
+          <p class="eyebrow" style="margin-bottom:6px" data-scene-label></p>
+          <p data-scene-text></p>
+          <p class="note"><a href="episode-01.html">Open the full episode</a></p>
+        </div>
+      </div>
+
+      <div style="margin-top:24px">
+        <label class="field-label" for="answer">Your answer</label>
+        <textarea id="answer" spellcheck="true" autocomplete="off" autocapitalize="sentences"></textarea>
+        <div class="field-foot"><span data-count>0 words</span><span data-saved>Your answer saves automatically on this device.</span></div>
+        <p class="empty-msg" data-empty hidden role="alert">Write at least a few words first. It doesn’t need to be perfect.</p>
+        <div class="btn-row" style="margin-top:20px">
+          <button type="button" class="btn btn-red" data-compare>Compare my answer</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 2: compare -->
+    <div id="step-compare" hidden>
+      <h1 style="font-size:clamp(1.7rem,4vw,2.4rem)">Compare your answer</h1>
+      <p class="lede" style="max-width:none">There’s no score. Look at the example, notice one thing you could do differently, and decide whether to edit or finish.</p>
+      <div class="compare">
+        <div class="col"><h3>Your answer</h3><div class="answer" data-your-answer></div></div>
+        <div class="col model"><h3>One possible answer</h3><div class="answer" data-model-answer></div></div>
+      </div>
+
+      <div data-hints-wrap hidden style="margin-top:24px">
+        <h2 style="font-size:1.25rem">Understood → correct</h2>
+        <p style="color:var(--ink-2)">People would probably understand you. To make it correct, check these verbs:</p>
+        <ul class="hint-list" data-hints></ul>
+        <p class="note" style="margin-top:10px">These are automatic suggestions and can be wrong. Trust your own reading too.</p>
+      </div>
+
+      <div style="margin-top:24px">
+        <h2 style="font-size:1.25rem">Check for yourself</h2>
+        <ul class="checklist" data-checks></ul>
+      </div>
+
+      <div class="callout" style="margin-top:24px"><p data-speak-tip></p></div>
+
+      <div class="btn-row" style="margin-top:24px">
+        <button type="button" class="btn btn-ghost" data-edit>Edit my answer</button>
+        <button type="button" class="btn btn-red" data-finish>Finish practice</button>
+      </div>
+    </div>
+
+    <!-- Step 3: done -->
+    <div id="step-done" hidden>
+      <div class="card done-card">
+        <svg class="tick" viewBox="0 0 72 72" fill="none" aria-hidden="true"><circle cx="36" cy="36" r="33" stroke="#E34234" stroke-width="4"/><path d="M22 37l10 10 19-22" stroke="#E34234" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h1 style="font-size:clamp(1.7rem,4vw,2.4rem)">Done for today.</h1>
+        <p class="lede" style="margin:0 auto 20px">You used English for something real. Do it again tomorrow with a different small part of your book.</p>
+        <p class="km" lang="km" style="color:var(--ink-2)">ប្រើបន្តិចៗរៀងរាល់ថ្ងៃ។</p>
+        <div class="btn-row" style="justify-content:center;margin-top:20px">
+          <a class="btn" href="progress.html">See my progress</a>
+          <button type="button" class="btn btn-ghost" data-try-again>Try again</button>
+          <span data-next></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="wordmark" style="font-size:1.4rem;margin-bottom:10px"><span>Learn</span><span>Differently.</span></div>
+      <p style="margin:0 0 6px"><span lang="km" class="km">រៀនបែបថ្មី</span> · Rethink how you learn.</p>
+      <p style="margin:0">A free, independent educational project for language learners in Cambodia.</p>
+    </div>
+    <div>
+      <h4>Learn</h4>
+      <ul>
+        <li><a href="episode-01.html">Episode 01</a></li>
+        <li><a href="practice-hub.html">Practice activities</a></li>
+        <li><a href="progress.html">My progress</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <ul>
+        <li><a href="https://www.youtube.com/@learndifferently-hsl" rel="noopener">YouTube</a></li>
+        <li><a href="about.html">About the project</a></li>
+        <li><a href="about.html#corrections">Report a mistake</a></li>
+      </ul>
+    </div>
+    <p class="fine">© <span data-year>2026</span> Learn Differently. Free to watch, free to practise. Your practice answers stay in this browser; nothing is sent to us.</p>
+  </div>
+</footer>
+</body>
+</html>
