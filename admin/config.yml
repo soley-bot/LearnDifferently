@@ -171,11 +171,11 @@ collections:
         name: role
         widget: select
         options:
-          - { label: Project coordinator, value: coordinator }
-          - { label: Content writer, value: writer }
-          - { label: Researcher, value: researcher }
-          - { label: "Creative (storyboard and visuals)", value: creative }
-          - { label: Community and social media, value: community }
+          - { label: Coordinator, value: coordinator }
+          - { label: "Story (research, script and voice)", value: story }
+          - { label: Visuals, value: visuals }
+          - { label: "Edit & sound", value: edit }
+          - { label: "Channel & audience", value: channel }
           - { label: Mentor, value: mentor }
       - { label: "Photo (optional, square WebP)", name: photo, widget: image, required: false }
       - { label: "Position on the page (1 = first)", name: order, widget: number, value_type: int, default: 1 }
