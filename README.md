@@ -52,4 +52,4 @@ Then open http://localhost:8000.
 
 ## Deploying
 
-It's a plain static site with no build step on the server: deploy the repository root to GitHub Pages, Vercel or Netlify as-is.
+It's a plain static site with no build step on the server. Netlify deploys the `main` branch using `netlify.toml` (publish directory: the repository root). Run `python3 build.py` and commit the generated pages before pushing.

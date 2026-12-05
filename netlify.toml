@@ -1,0 +1,33 @@
+# Static site: no build step on Netlify. The pages at the repo root are
+# generated locally with `python3 build.py` and committed.
+[build]
+  publish = "."
+  command = ""
+
+# Keep the source and build files off the live site.
+[[redirects]]
+  from = "/src/*"
+  to = "/404.html"
+  status = 404
+
+[[redirects]]
+  from = "/build.py"
+  to = "/404.html"
+  status = 404
+
+[[redirects]]
+  from = "/netlify.toml"
+  to = "/404.html"
+  status = 404
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
