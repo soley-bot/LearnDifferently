@@ -65,31 +65,40 @@ export function homePage(ctx, lang) {
   const arts = publishedArticles(ctx).slice(0, 3);
   const res = content.resources.find((r) => has(r.title));
   const social = ctx.socialLinks;
+  // Until a video is out, the hero points to one "start here" article (settings.startHere, or the newest one).
+  const epLive = ep && ep.status === "published" && ep.youtubeId;
+  const allArts = publishedArticles(ctx);
+  const start = epLive ? null : allArts.find((a) => a.slug === site.startHere) || allArts[0];
+  const cta = start
+    ? `<a class="cta" href="${url(lang, `/articles/${start.slug}/`)}">${esc(u("startHere", lang))}</a>`
+    : ep ? `<a class="cta" href="${url(lang, `/videos/${ep.id}/`)}">${esc(u("watchLatest", lang))}</a>` : "";
 
   let html = `<section class="wrap hero">
   <div>
     <h1>${has(site.headline) ? text(site.headline, lang, { label: true }) : esc(site.name)}</h1>
     ${has(site.tagline) ? `<p class="lead">${text(site.tagline, lang)}</p>` : ""}
-    ${ep ? `<div class="actions"><a class="cta" href="${url(lang, `/videos/${ep.id}/`)}">${esc(u("watchLatest", lang))}</a></div>` : ""}
+    ${cta ? `<div class="actions">${cta}</div>` : ""}
   </div>
   <div>${img("assets/images/ld-hero.webp", { alt: "", lazy: false, priority: true })}</div>
 </section>`;
 
-  if (ep) {
-    html += `
+  const videoBand = ep
+    ? `
 <section class="band"><div class="wrap">
-  <h2 class="eyebrow">${esc(u("latestVideo", lang))}</h2>
+  <h2 class="eyebrow">${esc(u(epLive ? "latestVideo" : "nextVideo", lang))}</h2>
   <div class="cards">${episodeCard(ctx, ep, lang)}</div>
-</div></section>`;
-  }
-  if (arts.length) {
-    html += `
+</div></section>`
+    : "";
+  // Articles come first while the first video is still coming soon.
+  const articleBand = arts.length
+    ? `
 <section class="band"><div class="wrap">
-  <h2 class="eyebrow">${esc(u("latestArticles", lang))}</h2>
-  <div class="cards">${arts.map((a) => articleCard(ctx, a, lang)).join("\n")}</div>
+  <h2 class="eyebrow">${esc(u(start ? "startReading" : "latestArticles", lang))}</h2>
+  <div class="cards">${(start ? [start, ...arts.filter((a) => a !== start)].slice(0, 3) : arts).map((a) => articleCard(ctx, a, lang)).join("\n")}</div>
   <p><a class="back" href="${url(lang, "/articles/")}">${esc(u("allArticles", lang))} →</a></p>
-</div></section>`;
-  }
+</div></section>`
+    : "";
+  html += start ? articleBand + videoBand : videoBand + articleBand;
   if (res) {
     html += `
 <section class="band"><div class="wrap split">

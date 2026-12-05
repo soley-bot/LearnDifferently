@@ -3,19 +3,20 @@
   "name": "Learn Differently",
   "url": "https://learndifferently-kh.netlify.app",
   "headline": {
-    "km": "",
-    "en": "Use the English you already know."
+    "km": "រៀនបែបថ្មី",
+    "en": "Rethink how you learn."
   },
   "tagline": {
-    "km": "",
-    "en": "Short videos that turn what you studied into something you can say in real life."
+    "km": "យើងលើកយកការស្រាវជ្រាវ និងបទពិសោធន៍ប្រចាំថ្ងៃមកពន្យល់ជាភាសាខ្មែរ ដោយមានចំណងជើងរងជាភាសាអង់គ្លេស។ ក្នុងវីដេអូនីមួយៗ អ្នកនឹងឃើញវិធីមួយដែលអាចសាកល្បងបាន។",
+    "en": "Our Khmer-language videos explore research and everyday experiences, with English subtitles and one practical idea to try in each episode."
   },
   "mission": {
     "km": [
-      "យើងជាច្រើននាក់រៀនភាសាច្រើនឆ្នាំ ប៉ុន្តែនៅតែស្ទាក់ស្ទើរពេលត្រូវប្រើវា។ ជារឿយៗ បញ្ហាមិនមែននៅត្រង់ការខិតខំទេ គឺនៅត្រង់របៀបដែលយើងត្រូវបានបង្រៀនឱ្យរៀន។ Learn Differently ពន្យល់ជាភាសាខ្មែរ អំពីរបៀបដែលការរៀនដំណើរការ និងរបៀបបញ្ចូលវាទៅក្នុងជីវិតប្រចាំថ្ងៃ។"
+      "តើអ្នកប្រើភាសាអង់គ្លេសនៅក្រៅថ្នាក់យ៉ាងដូចម្តេច? រៀនបែបថ្មី ជាគម្រោងអប់រំឯករាជ្យ និងឥតគិតថ្លៃសម្រាប់អ្នករៀនភាសានៅកម្ពុជា។"
     ],
     "en": [
-      "Many of us study a language for years and still freeze when we need to use it. Often the problem isn’t effort, it’s how we were taught to learn. Learn Differently explains, in Khmer, how learning works and how to build it into everyday life."
+      "How do you use English outside class? Learn Differently is a free, independent project for language learners in Cambodia.",
+      "Our mission is to help Cambodian learners rethink how they learn, build study habits they can keep and reflect on their progress, then apply this through meaningful use of English."
     ]
   },
   "approach": {
@@ -41,9 +42,10 @@
     "en": ""
   },
   "social": {
-    "youtube": "",
+    "youtube": "https://www.youtube.com/@learndifferently-hsl",
     "facebook": "",
     "tiktok": ""
   },
-  "contactEmail": ""
+  "contactEmail": "",
+  "startHere": "start-with-words-you-know"
 }
