@@ -4,7 +4,7 @@ The website for Learn Differently, a free, Khmer-led English-learning project. A
 
 Khmer is the default (`/`); English is under `/en/`.
 
-**To add an episode, article or team member, see [`content/README.md`](content/README.md).** All content is in `content/site.js`.
+**The team edits content at `/admin/`** (Decap CMS, GitHub login). Step-by-step guide: [`content/README.md`](content/README.md).
 
 ## Build
 
@@ -19,13 +19,14 @@ Optional environment variables:
 
 | Variable | Use |
 | --- | --- |
-| `SITE_URL` | The live address, e.g. `https://example.org`. Used for share previews, `hreflang` and `sitemap.xml`. Falls back to `site.url` in the content file, then to Netlify's `URL`. |
+| `SITE_URL` | The live address, e.g. `https://example.org`. Used for share previews, `hreflang` and `sitemap.xml`. Falls back to `url` in `content/settings.json`, then to Netlify's `URL`. |
 | `BASE_PATH` | A sub-folder, e.g. `/LearnDifferently` for a GitHub Pages project site. |
 
 ## Files
 
 ```
-content/site.js          all text, episodes, articles, resources, team and UI labels
+content/                 all text as JSON: settings, ui labels, and one file per episode, article, resource and team member
+admin/                   Decap CMS (index.html loads it; config.yml defines the forms)
 content/README.md        step-by-step guide for the student team
 templates/               page templates used by build.mjs (layout, pages, helpers)
 assets/css/site.css      all styles
@@ -37,6 +38,16 @@ archive/                 the original prototype, unchanged
 ```
 
 Pages are plain HTML and work without JavaScript. The only `localStorage` key is `ld.lang` (the chosen language). The feedback dialog keeps notes in `sessionStorage` for the current tab, and only appears while `site.preview` is `true`.
+
+## Content manager (one-time setup)
+
+`/admin/` runs [Decap CMS](https://decapcms.org) with the GitHub backend. Each editor signs in with their own GitHub account and needs write access to this repository. Netlify's free OAuth service handles the login:
+
+1. GitHub → Settings → Developer settings → OAuth Apps → New OAuth App. Homepage URL: the site address. Authorization callback URL: `https://api.netlify.com/auth/done`. Create a client secret.
+2. Netlify → the site → Project configuration (older accounts: Site configuration) → Access & security → OAuth → Install provider → GitHub, and paste the Client ID and secret.
+3. Invite each student: repository → Settings → Collaborators → Add people (role: Write).
+
+Publishing in the CMS commits to `main`, which triggers a Netlify build.
 
 ## Deploy
 

@@ -1,0 +1,214 @@
+# Decap CMS settings for the Learn Differently website.
+# Team members sign in at /admin/ with their own GitHub account (they must be a collaborator on the repository).
+# Every "Publish" saves a commit to main, and Netlify rebuilds the site in a minute or two.
+
+backend:
+  name: github
+  repo: soley-bot/LearnDifferently
+  branch: main
+  # Netlify's free GitHub login service (set up once under Netlify > Site configuration > Access & security > OAuth).
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+  commit_messages:
+    create: "Add {{collection}} “{{slug}}”"
+    update: "Update {{collection}} “{{slug}}”"
+    delete: "Delete {{collection}} “{{slug}}”"
+    uploadMedia: "Upload “{{path}}”"
+    deleteMedia: "Delete “{{path}}”"
+
+# Lets a developer try the CMS on their own computer with `npx decap-server`.
+local_backend: true
+
+site_url: /
+display_url: /
+logo_url: /assets/images/favicon.svg
+
+media_folder: assets/images
+public_folder: /assets/images
+
+collections:
+  # ---------------- Episodes ----------------
+  - name: episodes
+    label: Episodes
+    label_singular: Episode
+    description: One entry per video. The newest episode appears on the home page. Use “Coming soon” until the video is on YouTube.
+    folder: content/episodes
+    extension: json
+    format: json
+    editor: { preview: false }
+    create: true
+    delete: true
+    identifier_field: id
+    slug: "{{id}}"
+    summary: "EP{{number}} · {{id}} · {{status}}"
+    sortable_fields: [number, releaseMonth]
+    fields:
+      - { label: "Episode id (page address, e.g. ep02)", name: id, widget: string, pattern: ["^[a-z0-9-]+$", "Small letters, numbers and dashes only, e.g. ep02"] }
+      - { label: "Episode number", name: number, widget: number, value_type: int, min: 1 }
+      - label: Status
+        name: status
+        widget: select
+        default: coming-soon
+        options:
+          - { label: "Coming soon", value: coming-soon }
+          - { label: "Published (on YouTube)", value: published }
+      - { label: "Release month (YYYY-MM, e.g. 2027-02)", name: releaseMonth, widget: string, pattern: ["^\\d{4}-\\d{2}$", "Year and month, e.g. 2027-02"] }
+      - { label: "YouTube video id (the code after v= in the link)", name: youtubeId, widget: string, required: false, hint: "For https://www.youtube.com/watch?v=abc123XYZ write abc123XYZ. Leave empty until the video is public." }
+      - { label: "Length (minutes)", name: lengthMinutes, widget: number, value_type: int, required: false }
+      - { label: "Thumbnail (16:9 WebP, under 120 KB)", name: thumbnail, widget: image, required: false }
+      - label: Title
+        name: title
+        widget: object
+        fields: &line
+          - { label: "ខ្មែរ (Khmer)", name: km, widget: string, required: false }
+          - { label: "English", name: en, widget: string, required: false }
+      - label: One-line summary
+        name: summary
+        widget: object
+        fields: &shorttext
+          - { label: "ខ្មែរ (Khmer)", name: km, widget: text, required: false }
+          - { label: "English", name: en, widget: text, required: false }
+      - label: Key idea (2 to 4 short paragraphs)
+        name: keyIdea
+        widget: object
+        fields: &paragraphs
+          - { label: "ខ្មែរ (Khmer)", name: km, widget: list, required: false, field: { label: Paragraph, name: p, widget: text } }
+          - { label: "English", name: en, widget: list, required: false, field: { label: Paragraph, name: p, widget: text } }
+      - label: Transcript (optional; leave a blank line between paragraphs)
+        name: transcript
+        widget: object
+        fields: *shorttext
+      - label: Credits
+        name: credits
+        widget: list
+        required: false
+        summary: "{{fields.name}}"
+        fields:
+          - { label: Role, name: role, widget: object, fields: *line }
+          - { label: Name, name: name, widget: string }
+      - { label: "Needs review by the team", name: needsReview, widget: boolean, default: true, required: false }
+
+  # ---------------- Articles ----------------
+  - name: articles
+    label: Articles
+    label_singular: Article
+    description: Short reads. Newest first. An article with no text yet is not shown.
+    folder: content/articles
+    extension: json
+    format: json
+    editor: { preview: false }
+    create: true
+    delete: true
+    identifier_field: slug
+    slug: "{{slug}}"
+    summary: "{{date}} · {{slug}}"
+    sortable_fields: [date, slug]
+    fields:
+      - { label: "Page address (small letters and dashes, e.g. why-mistakes-help)", name: slug, widget: string, pattern: ["^[a-z0-9-]+$", "Small letters, numbers and dashes only"] }
+      - label: Category
+        name: category
+        widget: select
+        options:
+          - { label: Mindset, value: mindset }
+          - { label: Study habits, value: study-habits }
+          - { label: Reflection, value: reflection }
+      - { label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: Author, name: author, widget: string, required: false }
+      - { label: "Image (4:3 WebP, under 120 KB)", name: image, widget: image, required: false }
+      - { label: Title, name: title, widget: object, fields: *line }
+      - { label: One-line summary, name: summary, widget: object, fields: *shorttext }
+      - { label: Text, name: body, widget: object, fields: *paragraphs }
+      - { label: "Needs review by the team", name: needsReview, widget: boolean, default: true, required: false }
+
+  # ---------------- Resources ----------------
+  - name: resources
+    label: Resources
+    label_singular: Resource
+    description: Free downloads and links. Without a link, the resource is listed with no button.
+    folder: content/resources
+    extension: json
+    format: json
+    editor: { preview: false }
+    create: true
+    delete: true
+    identifier_field: id
+    slug: "{{id}}"
+    summary: "{{order}}. {{id}}"
+    sortable_fields: [order]
+    fields:
+      - { label: "Short id (small letters and dashes)", name: id, widget: string, pattern: ["^[a-z0-9-]+$", "Small letters, numbers and dashes only"] }
+      - { label: "Position in the list (1 = first)", name: order, widget: number, value_type: int, default: 1 }
+      - { label: Title, name: title, widget: object, fields: *line }
+      - { label: Short description, name: description, widget: object, fields: *shorttext }
+      - label: Type
+        name: type
+        widget: select
+        options:
+          - { label: PDF, value: pdf }
+          - { label: Google Doc, value: google-doc }
+          - { label: Worksheet, value: worksheet }
+          - { label: Link, value: link }
+      - { label: "Link (full address starting with https://)", name: url, widget: string, required: false }
+
+  # ---------------- Team ----------------
+  - name: team
+    label: Team
+    label_singular: Team member
+    description: Members with no name are not shown, so only add a name once the person agrees. Without a photo, the site shows initials.
+    folder: content/team
+    extension: json
+    format: json
+    editor: { preview: false }
+    create: true
+    delete: true
+    identifier_field: name
+    slug: "{{name}}"
+    summary: "{{order}}. {{role}}: {{name}}"
+    sortable_fields: [order]
+    fields:
+      - { label: "First name", name: name, widget: string, required: false }
+      - label: Role
+        name: role
+        widget: select
+        options:
+          - { label: Project coordinator, value: coordinator }
+          - { label: Content writer, value: writer }
+          - { label: Researcher, value: researcher }
+          - { label: "Creative (storyboard and visuals)", value: creative }
+          - { label: Community and social media, value: community }
+          - { label: Mentor, value: mentor }
+      - { label: "Photo (optional, square WebP)", name: photo, widget: image, required: false }
+      - { label: "Position on the page (1 = first)", name: order, widget: number, value_type: int, default: 1 }
+
+  # ---------------- Site settings ----------------
+  - name: settings
+    label: Site settings
+    editor: { preview: false }
+    files:
+      - name: site
+        label: Home page, About page and links
+        file: content/settings.json
+        fields:
+          - { label: "Preview mode (shows the feedback button and hides the site from Google)", name: preview, widget: boolean, default: true }
+          - { label: Site name, name: name, widget: string }
+          - { label: "Site address (e.g. https://learndifferently.org, no slash at the end)", name: url, widget: string, required: false }
+          - { label: Home page headline, name: headline, widget: object, fields: *line }
+          - { label: Home page tagline, name: tagline, widget: object, fields: *shorttext }
+          - { label: "Mission (About page, 2 or 3 short paragraphs)", name: mission, widget: object, fields: *paragraphs }
+          - label: "Our approach (About page, one line each)"
+            name: approach
+            widget: object
+            fields:
+              - { label: Why, name: why, widget: object, fields: *line }
+              - { label: What, name: what, widget: object, fields: *line }
+              - { label: How, name: how, widget: object, fields: *line }
+              - { label: Application, name: application, widget: object, fields: *line }
+          - { label: "Student-led line (About page)", name: studentLed, widget: object, fields: *shorttext }
+          - label: Social links (full addresses; empty ones are hidden)
+            name: social
+            widget: object
+            fields:
+              - { label: YouTube, name: youtube, widget: string, required: false }
+              - { label: Facebook, name: facebook, widget: string, required: false }
+              - { label: TikTok, name: tiktok, widget: string, required: false }
+          - { label: Contact email, name: contactEmail, widget: string, required: false }

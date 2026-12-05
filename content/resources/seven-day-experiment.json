@@ -1,0 +1,14 @@
+{
+  "id": "seven-day-experiment",
+  "order": 1,
+  "title": {
+    "km": "ការពិសោធន៍ប្រើភាសា ៧ ថ្ងៃ",
+    "en": "Seven-Day Language-Use Experiment"
+  },
+  "description": {
+    "km": "កិច្ចការតូចៗ ៧ ក្នុងមួយសប្ដាហ៍។",
+    "en": "Seven small daily tasks, one week."
+  },
+  "type": "pdf",
+  "url": ""
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "give-english-a-place-in-your-day",
+  "category": "study-habits",
+  "date": "2026-12-05",
+  "author": "",
+  "image": "/assets/images/ld-map.webp",
+  "title": {
+    "km": "រកពេលប្រើភាសាអង់គ្លេសក្នុងជីវិតប្រចាំថ្ងៃ",
+    "en": "Give English a place in your day"
+  },
+  "summary": {
+    "km": "ភ្ជាប់សកម្មភាពតូចមួយទៅនឹងអ្វីដែលអ្នកធ្វើស្រាប់។",
+    "en": "Tie a small action to something you already do."
+  },
+  "body": {
+    "km": [
+      "បន្ទាប់ពីចតកង់ ដារាពណ៌នាអ្វីមួយដែលបានឃើញតាមផ្លូវ។ ថ្ងៃចន្ទ គាត់និយាយពីស្ពាន។ ថ្ងៃអង្គារ ស្ពាននោះមានមនុស្សច្រើន។ ផ្លូវដដែលផ្តល់អ្វីថ្មីឱ្យគាត់និយាយ។"
+    ],
+    "en": [
+      "After Dara parks his bike, he describes one thing he passed. On Monday it is a bridge. On Tuesday the bridge is busy. The same route gives him something new to say."
+    ]
+  },
+  "needsReview": true
+}

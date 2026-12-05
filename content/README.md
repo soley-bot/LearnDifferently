@@ -1,99 +1,81 @@
 # How to update the Learn Differently website
 
-All the words on the website live in **one file: `content/site.js`**. You never need to touch the other files to add an episode, an article or a team member.
+The easiest way is the **content manager** at **`/admin/`** on the website (for example `https://<your-site>/admin/`). It shows simple forms, so you never need to touch code.
 
-Every piece of text has two versions:
+## First time: get access
 
-```js
-title: { km: "ខ្មែរ", en: "English" }
-```
+1. Make a free account at [github.com](https://github.com/signup) if you don't have one.
+2. Send your GitHub username to Soley. Soley adds you to the project.
+3. Accept the invitation email from GitHub.
+4. Open `/admin/` on the website and press **Login with GitHub**.
 
-- `km` is Khmer, which is what visitors see first.
-- `en` is English, under `/en/`.
-- If one is empty (`""`), the site shows the other one with a small "English only" or "Khmer only" label. So you can publish in one language first.
+## How it works
 
-Lists of paragraphs use square brackets, one paragraph per line, each in quotes and followed by a comma:
-
-```js
-body: {
-  km: ["កថាខណ្ឌទី១", "កថាខណ្ឌទី២"],
-  en: ["First paragraph.", "Second paragraph."]
-}
-```
-
-## Editing on GitHub (no installs needed)
-
-1. Open `content/site.js` on GitHub and press the pencil icon (Edit).
-2. Make your change.
-3. Press **Commit changes**. Write a short note, such as "Add EP02".
-4. The site rebuilds by itself within a couple of minutes.
-
-If the build fails, the old site stays online. Look for a missing comma or quote mark near the place you edited.
+- Every text has two boxes: **ខ្មែរ (Khmer)** and **English**. Khmer is what visitors see first. If you leave one empty, the site shows the other with a small "English only" or "Khmer only" label, so you can publish in one language first.
+- Lists of paragraphs (an article's text, an episode's key idea) have an **Add** button: one box per paragraph.
+- Press **Publish** (top of the page) to save. The website updates by itself in a minute or two.
+- If something you published doesn't appear after a few minutes, tell Soley: the site only updates when everything is filled in correctly, and the old version stays online until then.
 
 ## Add a new episode
 
-1. Make the thumbnail image: 16:9 (for example 1280 × 720), saved as **WebP**, ideally under 120 KB. Name it like `ep02-thumbnail.webp` and upload it to `assets/images/`.
-   - Optional: also upload a 480-pixel-wide copy named `ep02-thumbnail-480.webp`. Phones on mobile data will use the smaller one.
-2. In `content/site.js`, find `episodes: [`. Copy the whole EP01 block, from its `{` to its `},`, and paste it just below.
-3. Change the copy:
-   - `id`: `"ep02"` (small letters, numbers and dashes only; it becomes the page address `/videos/ep02/`).
-   - `number`: `2`
-   - `status`: `"coming-soon"` until the video is on YouTube, then `"published"`.
-   - `releaseMonth`: year and month, like `"2027-02"`.
-   - `youtubeId`: the code after `v=` in the YouTube link. For `https://www.youtube.com/watch?v=abc123XYZ`, it is `"abc123XYZ"`. Leave it `""` until the video is public.
-   - `lengthMinutes`: for example `7`.
-   - `thumbnail`: `"assets/images/ep02-thumbnail.webp"`
-   - `title`, `summary`, `keyIdea` (2 to 4 short paragraphs), `transcript` (leave a blank line between paragraphs: write `\n\n`).
-   - `credits`: one line per person, for example
-     `{ role: { km: "អត្ថបទ", en: "Script" }, name: "Dara" },`
-   - Delete `needsReview: true` once the team has checked the text.
-4. Commit. The new episode appears on the Home page, the Videos page, and in the "Previous / Next" links on the other episodes.
+1. Make the thumbnail image: 16:9 (for example 1280 × 720), saved as **WebP**, under 120 KB.
+2. In the content manager, open **Episodes** and press **New Episode**.
+3. Fill in:
+   - **Episode id**: `ep02`, `ep03`… It becomes the page address `/videos/ep02/`.
+   - **Episode number**: `2`.
+   - **Status**: *Coming soon* until the video is public on YouTube, then *Published*.
+   - **Release month**: year and month, like `2027-02`.
+   - **YouTube video id**: the code after `v=` in the YouTube link. For `https://www.youtube.com/watch?v=abc123XYZ`, write `abc123XYZ`. Leave empty until the video is public.
+   - **Length**, **Thumbnail** (press *Choose an image* and upload it), **Title**, **One-line summary**, **Key idea** (2 to 4 short paragraphs), **Transcript** (optional).
+   - **Credits**: press *Add credits* once per person, with their role and name.
+   - Untick **Needs review** once the team has checked the text.
+4. Press **Publish**. The new episode appears on the Home page, the Videos page, and in the "Previous / Next" links of the other episodes.
 
 ## Add an article
 
-1. Optional: upload an image (4:3 works best, WebP, under 120 KB) to `assets/images/`.
-2. In `content/site.js`, find `articles: [`, copy one article block and paste it below.
-3. Change:
-   - `slug`: the page address, small letters and dashes, like `"why-mistakes-help"`.
-   - `category`: `"mindset"`, `"study-habits"` or `"reflection"`.
-   - `date`: `"2027-01-20"` (year-month-day). Newest articles appear first.
-   - `author`: your name, or `""`.
-   - `image`: `"assets/images/your-image.webp"`, or `""` for none.
-   - `title`, `summary` (one line), `body` (paragraphs).
-4. Commit. An article with no body text yet is not shown.
+1. Open **Articles** and press **New Article**.
+2. Fill in the **page address** (small letters and dashes, like `why-mistakes-help`), **category**, **date**, **author**, an optional **image** (4:3 WebP, under 120 KB), **title**, **summary** and **text**.
+3. Press **Publish**. Newest articles appear first. An article with no text yet is not shown.
 
 ## Add a resource
 
-Copy a block in `resources: [` and fill in `title`, `description`, `type` (`"pdf"`, `"google-doc"`, `"worksheet"` or `"link"`) and `url` (the full link, starting with `https://`). Until `url` is filled in, the resource is listed with no button.
+Open **Resources** → **New Resource**. Fill in the title, description, type and the full link (starting with `https://`). Until the link is filled in, the resource is listed with no button. **Position in the list** sets the order (1 = first).
 
 ## Add or change a team member
 
-In `team: [`, fill in the `name`. Members with an empty name are not shown, so nobody is listed until they agree to be named.
+Open **Team**. Fill in the **first name**, **role** and an optional square **photo**. Members with no name are not shown, so only add a name once the person agrees to be named. Without a photo, the site shows their initials.
 
-- `role`: `"coordinator"`, `"writer"`, `"researcher"`, `"creative"`, `"community"` or `"mentor"`.
-- `photo`: optional. Upload a square WebP (for example 200 × 200) to `assets/images/` and write its path, like `"assets/images/team-dara.webp"`. Without a photo, the site shows the person's initials.
+## Home page, About page and links
 
-## Social links and email
-
-In `site:`, fill in `social` (full links to the YouTube, Facebook and TikTok pages) and `contactEmail`. Empty ones are hidden.
-
-## Words on buttons and menus
-
-These are in `ui:` at the bottom of the file. Most of the Khmer there comes from the prototype; a few labels were added by the developer and should be checked by the team.
+Open **Site settings**. Here you can change the headline and tagline, the mission and "Our approach" lines, the social media links and the contact email. Empty links are hidden.
 
 ## Going live for real
 
-While the team is reviewing, `preview: true` shows the "Leave feedback" button and hides the site from Google. When you are ready to launch:
+While the team is reviewing, **Preview mode** is on: it shows the "Leave feedback" button and hides the site from Google. When you are ready to launch, open **Site settings**, turn **Preview mode** off and fill in the **Site address**.
 
-1. Set `preview: false`.
-2. Set `url` to the site's address, like `"https://learndifferently.org"` (no slash at the end).
+---
 
-## Preview on your own computer (optional)
+## For developers
 
-You need [Node.js](https://nodejs.org) 18 or newer. Nothing else to install.
+The content manager is [Decap CMS](https://decapcms.org). Its settings are in `admin/config.yml`. It saves plain JSON files:
+
+```
+content/settings.json      site settings, Home and About text
+content/ui.json            words on menus and buttons (edit by hand; not in the content manager)
+content/episodes/*.json    one file per episode
+content/articles/*.json    one file per article
+content/resources/*.json   one file per resource
+content/team/*.json        one file per team member
+```
+
+Every text field is `{ "km": "…", "en": "…" }`; paragraph lists are `{ "km": ["…"], "en": ["…"] }`. Images go in `assets/images/`; if you also add a 480-pixel-wide copy named `<name>-480.webp`, phones will use it.
+
+Preview on your own computer (Node.js 18 or newer, nothing to install):
 
 ```bash
 node build.mjs --serve
 ```
 
-Then open <http://localhost:8080>. Run it again after each change to `content/site.js`. The build also tells you about mistakes, such as two episodes with the same id or an image that can't be found.
+Then open <http://localhost:8080>. The build reports mistakes, such as two episodes with the same id or an image that can't be found.
+
+To try the content manager locally without GitHub, run `npx decap-server` in the repository in a second terminal, then open <http://localhost:8080/admin/>. It edits the files on your computer.

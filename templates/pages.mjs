@@ -1,4 +1,4 @@
-// The body of each page. Every visible line comes from content/site.js.
+// The body of each page. Every visible line comes from the files in content/.
 
 export const epLabel = (ep) => "EP" + String(ep.number).padStart(2, "0");
 export const episodesNewestFirst = (c) => [...c.episodes].sort((a, b) => b.number - a.number);

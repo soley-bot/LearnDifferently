@@ -1,26 +1,29 @@
 #!/usr/bin/env node
 // Learn Differently: zero-dependency static site build.
-// Reads content/site.js and writes every page, in Khmer and English, to dist/.
+// Reads the files in content/ and writes every page, in Khmer and English, to dist/.
+// It also copies the CMS (admin/) so the team can edit content at /admin/.
 //
 //   node build.mjs              build the site into dist/
 //   node build.mjs --serve      build, then preview at http://localhost:8080
 //
 // Optional settings (environment variables):
-//   SITE_URL   the live address, e.g. https://example.org (overrides site.url in content/site.js).
+//   SITE_URL   the live address, e.g. https://example.org (overrides "url" in content/settings.json).
 //              Netlify sets URL automatically, and it is used when SITE_URL is not set.
 //   BASE_PATH  a sub-folder the site lives in, e.g. /LearnDifferently for a GitHub Pages project site.
 
 import { mkdirSync, rmSync, writeFileSync, cpSync, existsSync, readFileSync, statSync } from "node:fs";
 import { join, dirname, extname } from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
 import { createServer } from "node:http";
 import { createContext, LANGS, plain, has } from "./templates/helpers.mjs";
 import { layout, socialLinks } from "./templates/layout.mjs";
 import * as P from "./templates/pages.mjs";
+import { loadContent } from "./templates/content.mjs";
 
 const root = dirname(fileURLToPath(import.meta.url));
 const out = join(root, "dist");
-const content = (await import(pathToFileURL(join(root, "content/site.js")).href + "?t=" + Date.now())).default;
+const loaded = loadContent(root);
+const content = loaded.content;
 
 const trim = (s) => String(s || "").replace(/\/+$/, "");
 const base = trim(process.env.BASE_PATH);
@@ -28,7 +31,11 @@ const base = trim(process.env.BASE_PATH);
 const origin = trim(process.env.SITE_URL || content.site.url || process.env.URL);
 
 // ---------- Check the content file ----------
-const problems = [];
+const problems = [...loaded.problems];
+if (problems.length) {
+  console.error("The content files have problems:\n- " + problems.join("\n- "));
+  process.exit(1);
+}
 const warnings = [];
 const ids = new Set();
 for (const ep of content.episodes) {
@@ -45,16 +52,16 @@ for (const a of content.articles) {
   if (!/^[a-z0-9-]+$/.test(a.slug || "")) problems.push(`Article slug "${a.slug}" must use only lowercase letters, numbers and dashes.`);
   if (slugs.has(a.slug)) problems.push(`Two articles have the slug "${a.slug}".`);
   slugs.add(a.slug);
-  if (!content.ui.categories[a.category]) problems.push(`Article "${a.slug}": unknown category "${a.category}".`);
+  if (!content.ui.categories?.[a.category]) problems.push(`Article "${a.slug}": unknown category "${a.category}".`);
   if (!has(a.body)) warnings.push(`Article "${a.slug}" has no text yet, so it is not shown.`);
   if (a.image && !existsSync(join(root, a.image))) warnings.push(`Article "${a.slug}": image not found: ${a.image}`);
 }
 for (const m of content.team) {
-  if (!content.ui.roles[m.role]) problems.push(`Team member "${m.name}": unknown role "${m.role}".`);
+  if (!content.ui.roles?.[m.role]) problems.push(`Team member "${m.name}": unknown role "${m.role}".`);
   if (m.photo && !existsSync(join(root, m.photo))) warnings.push(`Team member "${m.name}": photo not found: ${m.photo}`);
 }
 if (problems.length) {
-  console.error("The content file has problems:\n- " + problems.join("\n- "));
+  console.error("The content files have problems:\n- " + problems.join("\n- "));
   process.exit(1);
 }
 
@@ -62,6 +69,7 @@ if (problems.length) {
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 cpSync(join(root, "assets"), join(out, "assets"), { recursive: true });
+cpSync(join(root, "admin"), join(out, "admin"), { recursive: true });
 
 const ctx = createContext({ content, root, base, siteUrl: origin });
 ctx.socialLinks = socialLinks(ctx);
@@ -166,7 +174,7 @@ if (origin) {
   });
   writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join("\n")}\n</urlset>\n`);
 } else {
-  warnings.push("No site address set (site.url in content/site.js, or SITE_URL), so sitemap.xml was not made and share links are relative.");
+  warnings.push("No site address set (url in content/settings.json, or SITE_URL), so sitemap.xml was not made and share links are relative.");
 }
 
 for (const w of warnings) console.warn("Note: " + w);

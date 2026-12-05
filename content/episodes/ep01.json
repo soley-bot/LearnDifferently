@@ -1,0 +1,33 @@
+{
+  "id": "ep01",
+  "number": 1,
+  "status": "coming-soon",
+  "releaseMonth": "2027-01",
+  "youtubeId": "",
+  "lengthMinutes": null,
+  "thumbnail": "/assets/images/ld-hero.webp",
+  "title": {
+    "km": "និយាយអំពីថ្ងៃម្សិលមិញរបស់អ្នក",
+    "en": "Talk about your yesterday"
+  },
+  "summary": {
+    "km": "ប្រើកាលអតីតដែលអ្នកធ្លាប់រៀន ដើម្បីនិទានរឿងតូចមួយអំពីថ្ងៃរបស់អ្នក។",
+    "en": "Use the past tense you already learned to tell one small story about your day."
+  },
+  "keyIdea": {
+    "km": [
+      "យើងភាគច្រើនបានរៀនកាលអតីតនៅសាលា ប៉ុន្តែកម្រប្រើវាក្រៅពីលំហាត់។ វគ្គនេះប្រែក្លាយចំណុចវេយ្យាករណ៍មួយ ទៅជាការសន្ទនាពិតមួយ។",
+      "អ្នកមិនចាំបាច់និយាយប្រយោគល្អឥតខ្ចោះទេ។ អ្នកត្រូវការប្រយោគមួយ ដែលអ្នកអាចនិយាយទៅកាន់នរណាម្នាក់បានថ្ងៃនេះ។"
+    ],
+    "en": [
+      "Most of us learned the past tense in school, but we rarely use it outside a worksheet. This episode turns one grammar point into one real conversation.",
+      "You don’t need perfect sentences. You need one sentence you can actually say to someone today."
+    ]
+  },
+  "transcript": {
+    "km": "",
+    "en": ""
+  },
+  "credits": [],
+  "needsReview": true
+}
