@@ -40,7 +40,7 @@ build.mjs                the build script
 archive/                 the original prototype, unchanged
 ```
 
-Pages are plain HTML and work without JavaScript. The only `localStorage` key is `ld.lang` (the chosen language). The feedback dialog keeps notes in `sessionStorage` for the current tab, and only appears while `site.preview` is `true`.
+Pages are plain HTML and work without JavaScript. `localStorage` holds only display preferences: `ld.lang` (the chosen language) and `ld.theme` (light or dark, set by the header switch; without it the device setting is used). The feedback dialog keeps notes in `sessionStorage` for the current tab, and only appears while `site.preview` is `true`.
 
 ## Content manager (one-time setup)
 

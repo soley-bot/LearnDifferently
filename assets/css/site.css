@@ -17,8 +17,12 @@
   --panel:#f1ebe2;--line:#c9c0b5;--card:#fffdf8;
   --focus:#1557a4;
 }
+/* Dark theme: follows the device setting, unless the visitor picked a theme
+   with the header switch (html[data-theme], saved as localStorage "ld.theme"). */
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1b1917;--ink:#f1ebe2;--muted:#b9ada2;--red:#ff6a5c;--panel:#26231f;--line:#4a443e;--card:#221f1c;--focus:#8ab8f0}
 @media (prefers-color-scheme:dark){
-  :root{--bg:#1b1917;--ink:#f1ebe2;--muted:#b9ada2;--red:#ff6a5c;--panel:#26231f;--line:#4a443e;--card:#221f1c;--focus:#8ab8f0}
+  :root:not([data-theme=light]){--bg:#1b1917;--ink:#f1ebe2;--muted:#b9ada2;--red:#ff6a5c;--panel:#26231f;--line:#4a443e;--card:#221f1c;--focus:#8ab8f0}
 }
 
 *,*::before,*::after{box-sizing:border-box;min-width:0}
@@ -63,10 +67,16 @@ h2.eyebrow{font-size:.95rem;letter-spacing:0;line-height:1.5}
 .lang{display:flex;gap:4px}
 .lang a{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:44px;text-decoration:none;font-weight:700;border-bottom:3px solid transparent}
 .lang a[aria-current]{border-color:var(--red)}
+.tools{display:flex;align-items:center;gap:4px}
+.theme{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid transparent;border-radius:50%;background:transparent;color:inherit;cursor:pointer}
+.theme:hover{border-color:var(--line)}
+.theme svg{width:22px;height:22px}
+.theme .moon,:root[data-dark] .theme .sun{display:block}
+.theme .sun,:root[data-dark] .theme .moon{display:none}
 @media (max-width:760px){
   .bar{display:grid;grid-template-columns:1fr auto;padding-top:10px;gap:2px}
   .nav{grid-column:1/-1;grid-row:2;justify-content:space-between;gap:2px}
-  .lang{grid-column:2;grid-row:1}
+  .tools{grid-column:2;grid-row:1}
   .nav a{font-size:.88rem}
 }
 

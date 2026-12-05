@@ -13,6 +13,12 @@ export function socialLinks(ctx) {
 // The Red sun mark (assets/brand/mark.svg), inlined so it needs no extra request.
 const MARK = `<svg class="mark" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><circle cx="256" cy="256" r="256" fill="#c72522"/><path fill="#faf7f1" d="M115.87 347.2V146.05H157.72V310.75H242.77V347.2ZM316.48 350.44Q294.88 350.44 277.87 340.18Q260.86 329.92 251 312.37Q241.15 294.82 241.15 273.49Q241.15 251.89 251.14 234.47Q261.13 217.06 278.14 206.8Q295.15 196.54 316.21 196.54Q332.41 196.54 344.96 202.61Q357.52 208.69 364.81 219.76L358.6 227.86V142.81H399.1V347.2H361.3V320.2L365.08 328.57Q357.52 339.37 344.56 344.9Q331.6 350.44 316.48 350.44ZM321.34 313.99Q332.41 313.99 340.78 308.86Q349.15 303.73 353.88 294.55Q358.6 285.37 358.6 273.49Q358.6 261.61 353.88 252.43Q349.15 243.25 340.78 238.12Q332.41 232.99 321.34 232.99Q310.27 232.99 301.5 238.25Q292.72 243.52 287.86 252.56Q283 261.61 283 273.49Q283 285.37 287.86 294.55Q292.72 303.73 301.5 308.86Q310.27 313.99 321.34 313.99Z"/></svg>`;
 
+// Runs before the stylesheet so a saved theme applies without a flash.
+// html[data-theme] is set only when the visitor picked a theme; html[data-dark] mirrors what is shown.
+const THEME_BOOT = `(function(){var r=document.documentElement,t=null;try{t=localStorage.getItem("ld.theme")}catch(e){}if(t==="light"||t==="dark")r.setAttribute("data-theme",t);var d=t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);if(d)r.setAttribute("data-dark","")})()`;
+const SUN = `<svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>`;
+const MOON = `<svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>`;
+
 export function layout(ctx, page) {
   const { esc, u, url, asset, abs, content } = ctx;
   const { lang, path, section, title, description, body, ogImage, ogType = "website", home = false } = page;
@@ -77,6 +83,7 @@ ${site.preview ? '<meta name="robots" content="noindex">\n' : ""}<link rel="cano
 <link rel="apple-touch-icon" href="${asset("assets/icons/apple-touch-icon.png")}">
 <link rel="manifest" href="${asset("site.webmanifest")}">
 <link rel="preload" href="${asset("assets/fonts/" + font)}" as="font" type="font/woff2" crossorigin>
+<script>${THEME_BOOT}</script>
 <link rel="stylesheet" href="${asset("assets/css/site.css")}">
 <script src="${asset("assets/js/site.js")}" defer></script>
 </head>
@@ -88,7 +95,10 @@ ${site.preview ? '<meta name="robots" content="noindex">\n' : ""}<link rel="cano
     <nav class="nav" aria-label="${esc(u("mainNav", lang))}">
       ${nav}
     </nav>
-    <div class="lang">${langLink("km")}${langLink("en")}</div>
+    <div class="tools">
+      <button class="theme" id="theme" type="button" aria-pressed="false" aria-label="${esc(u("darkMode", lang))}" title="${esc(u("darkMode", lang))}" hidden>${SUN}${MOON}</button>
+      <div class="lang">${langLink("km")}${langLink("en")}</div>
+    </div>
   </div>
 </header>
 <main id="content" tabindex="-1">
