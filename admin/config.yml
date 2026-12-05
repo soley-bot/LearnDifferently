@@ -194,6 +194,7 @@ collections:
           - { label: "Site address (e.g. https://learndifferently.org, no slash at the end)", name: url, widget: string, required: false }
           - { label: Home page headline, name: headline, widget: object, fields: *line }
           - { label: Home page tagline, name: tagline, widget: object, fields: *shorttext }
+          - { label: "Start here article (shown on the home page until the first video is out)", name: startHere, widget: relation, collection: articles, value_field: slug, search_fields: [slug, title.en, title.km], display_fields: ["{{slug}}"], required: false }
           - { label: "Mission (About page, 2 or 3 short paragraphs)", name: mission, widget: object, fields: *paragraphs }
           - label: "Our approach (About page, one line each)"
             name: approach

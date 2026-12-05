@@ -45,6 +45,18 @@
     "km": "មើលវីដេអូចុងក្រោយ",
     "en": "Watch the latest video"
   },
+  "startHere": {
+    "km": "ចាប់ផ្តើមនៅទីនេះ",
+    "en": "Start here"
+  },
+  "startReading": {
+    "km": "ចាប់ផ្តើមអាន",
+    "en": "Start reading"
+  },
+  "nextVideo": {
+    "km": "វីដេអូបន្ទាប់",
+    "en": "Next video"
+  },
   "latestVideo": {
     "km": "វីដេអូថ្មីបំផុត",
     "en": "Latest video"
