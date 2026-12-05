@@ -21,7 +21,7 @@ local_backend: true
 
 site_url: /
 display_url: /
-logo_url: /assets/images/favicon.svg
+logo_url: /assets/icons/favicon.svg
 
 media_folder: assets/images
 public_folder: /assets/images

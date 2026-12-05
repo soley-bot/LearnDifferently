@@ -32,6 +32,8 @@ templates/               page templates used by build.mjs (layout, pages, helper
 assets/css/site.css      all styles
 assets/js/site.js        language preference, lite YouTube embed, feedback dialog
 assets/images/           images (WebP); a "-480" copy is used as a small variant when present
+assets/icons/            favicon (SVG + ICO), app and home-screen icons; regenerate with `node tools/make-icons.mjs <mark.svg>`
+tools/make-icons.mjs     makes the PNG/ICO icons from the square logo mark (needs Playwright; not part of the build)
 assets/fonts/            self-hosted Kantumruy Pro (Khmer) and Plus Jakarta Sans (Latin), woff2
 build.mjs                the build script
 archive/                 the original prototype, unchanged

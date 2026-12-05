@@ -67,8 +67,12 @@ ${site.preview ? '<meta name="robots" content="noindex">\n' : ""}<link rel="cano
 <meta name="twitter:title" content="${esc(title || site.name)}">
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${esc(ogImg)}">
-<meta name="theme-color" content="#faf7f1">
-<link rel="icon" href="${asset("assets/images/favicon.svg")}" type="image/svg+xml">
+<meta name="theme-color" content="#faf7f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1917" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="${asset("assets/icons/favicon.ico")}" sizes="48x48">
+<link rel="icon" href="${asset("assets/icons/favicon.svg")}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${asset("assets/icons/apple-touch-icon.png")}">
+<link rel="manifest" href="${asset("site.webmanifest")}">
 <link rel="preload" href="${asset("assets/fonts/" + font)}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${asset("assets/css/site.css")}">
 <script src="${asset("assets/js/site.js")}" defer></script>
