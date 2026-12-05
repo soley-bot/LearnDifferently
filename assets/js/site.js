@@ -1,7 +1,8 @@
 // Learn Differently: the only scripts on the site.
 // 1. Remember the chosen language (localStorage "ld.lang").
-// 2. Lite YouTube embed: load the player only after a tap.
-// 3. Feedback dialog, only while the site is in preview.
+// 2. Light/dark switch (localStorage "ld.theme"). Without a choice, the device setting wins.
+// 3. Lite YouTube embed: load the player only after a tap.
+// 4. Feedback dialog, only while the site is in preview.
 (function () {
   var KEY = "ld.lang";
   var root = document.documentElement;
@@ -23,7 +24,33 @@
     if (a) store(KEY, a.getAttribute("data-lang"));
   });
 
-  // 2. Lite YouTube embed.
+  // 2. Light/dark switch. The <head> script already applied a saved choice.
+  var btn = document.getElementById("theme");
+  var mq = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
+  function isDark() {
+    var t = root.getAttribute("data-theme");
+    return t ? t === "dark" : !!(mq && mq.matches);
+  }
+  function paint() {
+    var d = isDark();
+    root.toggleAttribute("data-dark", d);
+    if (btn) btn.setAttribute("aria-pressed", String(d));
+    var bg = getComputedStyle(root).getPropertyValue("--bg").trim();
+    document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.setAttribute("content", bg); });
+  }
+  if (btn) {
+    btn.hidden = false;
+    btn.addEventListener("click", function () {
+      var next = isDark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      store("ld.theme", next);
+      paint();
+    });
+  }
+  if (mq && mq.addEventListener) mq.addEventListener("change", paint);
+  paint();
+
+  // 3. Lite YouTube embed.
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a.video-play[data-yt]");
     if (!a) return;
@@ -38,7 +65,7 @@
     f.focus();
   });
 
-  // 3. Feedback dialog (preview only). Notes stay in this browser tab until it is closed.
+  // 4. Feedback dialog (preview only). Notes stay in this browser tab until it is closed.
   var open = document.getElementById("fb-open");
   var dlg = document.getElementById("fb");
   if (!open || !dlg || typeof dlg.showModal !== "function") return;
