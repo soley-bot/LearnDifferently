@@ -3,7 +3,12 @@
   "category": "study-habits",
   "date": "2026-12-05",
   "author": "",
-  "image": "/assets/images/ld-map.webp",
+  "image": "/assets/images/articles/give-english-a-place-in-your-day/header.webp",
+  "socialImage": "/assets/images/articles/give-english-a-place-in-your-day/social.jpg",
+  "imageAlt": {
+    "km": "ដារាឈរកាន់ចង្កូតកង់ សម្លឹងមើលអ្នកជិះកង់ពីរនាក់កំពុងឆ្លងស្ពានលើប្រឡាយ។",
+    "en": "Dara rests his hands on his bicycle and watches two cyclists cross the canal bridge."
+  },
   "title": {
     "km": "រកពេលប្រើភាសាអង់គ្លេសក្នុងជីវិតប្រចាំថ្ងៃ",
     "en": "Give English a place in your day"

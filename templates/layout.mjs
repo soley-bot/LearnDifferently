@@ -21,12 +21,12 @@ const MOON = `<svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable
 
 export function layout(ctx, page) {
   const { esc, u, url, asset, abs, content } = ctx;
-  const { lang, path, section, title, description, body, ogImage, ogType = "website", home = false } = page;
+  const { lang, path, section, title, description, body, ogImage, ogImageAlt, ogType = "website", home = false } = page;
   const site = content.site;
   const alt = other(lang);
   const fullTitle = title ? `${title} · ${site.name}` : site.name;
   const canonical = abs(url(lang, path));
-  const ogImg = ogImage ? abs(asset(ogImage)) : abs(asset("assets/images/og-default.jpg"));
+  const ogImg = ctx.socialImageOrigin + asset(ogImage || "assets/images/og-default.jpg");
   const font = lang === "km" ? "kantumruy-pro-khmer-400-normal.woff2" : "plus-jakarta-sans-latin-400-normal.woff2";
 
   const nav = NAV.map((k) => `<a href="${url(lang, NAV_PATH[k])}"${section === k ? ' aria-current="page"' : ""}>${esc(u("nav." + k, lang))}</a>`).join("\n      ");
@@ -69,13 +69,13 @@ ${site.preview ? '<meta name="robots" content="noindex">\n' : ""}<link rel="cano
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="${ogType}">
 <meta property="og:url" content="${esc(canonical)}">
-<meta property="og:image" content="${esc(ogImg)}">
+<meta property="og:image" content="${esc(ogImg)}">${ogImage && ogImageAlt ? `\n<meta property="og:image:alt" content="${esc(ogImageAlt)}">` : ""}
 <meta property="og:locale" content="${lang === "km" ? "km_KH" : "en_US"}">
 <meta property="og:locale:alternate" content="${alt === "km" ? "km_KH" : "en_US"}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title || site.name)}">
 <meta name="twitter:description" content="${esc(description)}">
-<meta name="twitter:image" content="${esc(ogImg)}">
+<meta name="twitter:image" content="${esc(ogImg)}">${ogImage && ogImageAlt ? `\n<meta name="twitter:image:alt" content="${esc(ogImageAlt)}">` : ""}
 <meta name="theme-color" content="#faf7f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1917" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="${asset("assets/icons/favicon.ico")}" sizes="48x48">

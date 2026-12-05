@@ -3,7 +3,12 @@
   "category": "mindset",
   "date": "2026-12-05",
   "author": "",
-  "image": "/assets/images/ld-hero.webp",
+  "image": "/assets/images/articles/start-with-words-you-know/header.webp",
+  "socialImage": "/assets/images/articles/start-with-words-you-know/social.jpg",
+  "imageAlt": {
+    "km": "លីណាកាន់ស្វាយមួយផ្លែផ្អឹបនឹងទ្រូង។ អ្នកលក់ញញឹម ហើយហុចស្វាយមួយផ្លែទៀតឱ្យនាង។",
+    "en": "Lina holds a mango against her chest as the smiling vendor offers her a second one across the counter."
+  },
   "title": {
     "km": "ចាប់ផ្តើមជាមួយពាក្យដែលអ្នកចេះស្រាប់",
     "en": "You can start with words you already know"
