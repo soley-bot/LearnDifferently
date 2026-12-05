@@ -1,0 +1,258 @@
+{
+  "langName": {
+    "km": "ខ្មែរ",
+    "en": "EN"
+  },
+  "switchTo": {
+    "km": "Khmer",
+    "en": "English"
+  },
+  "skip": {
+    "km": "រំលងទៅមាតិកា",
+    "en": "Skip to content"
+  },
+  "nav": {
+    "home": {
+      "km": "ទំព័រដើម",
+      "en": "Home"
+    },
+    "videos": {
+      "km": "វីដេអូ",
+      "en": "Videos"
+    },
+    "articles": {
+      "km": "អត្ថបទ",
+      "en": "Articles"
+    },
+    "resources": {
+      "km": "ធនធាន",
+      "en": "Resources"
+    },
+    "about": {
+      "km": "អំពីយើង",
+      "en": "About"
+    }
+  },
+  "mainNav": {
+    "km": "ម៉ឺនុយមេ",
+    "en": "Main"
+  },
+  "watchLatest": {
+    "km": "មើលវីដេអូចុងក្រោយ",
+    "en": "Watch the latest video"
+  },
+  "latestVideo": {
+    "km": "វីដេអូថ្មីបំផុត",
+    "en": "Latest video"
+  },
+  "latestArticles": {
+    "km": "អត្ថបទថ្មីៗ",
+    "en": "Latest articles"
+  },
+  "freeResource": {
+    "km": "ធនធានឥតគិតថ្លៃ",
+    "en": "Free resource"
+  },
+  "followUs": {
+    "km": "តាមដានយើង",
+    "en": "Follow us"
+  },
+  "comingSoon": {
+    "km": "ឆាប់ៗនេះ",
+    "en": "Coming soon"
+  },
+  "play": {
+    "km": "ចាក់",
+    "en": "Play"
+  },
+  "minutes": {
+    "km": "នាទី",
+    "en": "min"
+  },
+  "minRead": {
+    "km": "នាទីអាន",
+    "en": "min read"
+  },
+  "keyIdea": {
+    "km": "គំនិតសំខាន់",
+    "en": "Key idea"
+  },
+  "transcript": {
+    "km": "អត្ថបទវីដេអូ",
+    "en": "Transcript"
+  },
+  "credits": {
+    "km": "អ្នករួមចំណែក",
+    "en": "Credits"
+  },
+  "previous": {
+    "km": "មុន",
+    "en": "Previous"
+  },
+  "next": {
+    "km": "បន្ទាប់",
+    "en": "Next"
+  },
+  "allVideos": {
+    "km": "វីដេអូទាំងអស់",
+    "en": "All videos"
+  },
+  "allArticles": {
+    "km": "អត្ថបទទាំងអស់",
+    "en": "All articles"
+  },
+  "by": {
+    "km": "ដោយ",
+    "en": "By"
+  },
+  "open": {
+    "km": "បើក",
+    "en": "Open"
+  },
+  "mission": {
+    "km": "បេសកកម្ម",
+    "en": "Mission"
+  },
+  "approach": {
+    "km": "វិធីសាស្ត្ររបស់យើង",
+    "en": "Our approach"
+  },
+  "team": {
+    "km": "ក្រុមស្ថាបនិក",
+    "en": "The founding team"
+  },
+  "contact": {
+    "km": "ទំនាក់ទំនង",
+    "en": "Contact"
+  },
+  "englishOnly": {
+    "km": "មានតែភាសាអង់គ្លេស",
+    "en": "English only"
+  },
+  "khmerOnly": {
+    "km": "មានតែភាសាខ្មែរ",
+    "en": "Khmer only"
+  },
+  "notFound": {
+    "km": "រកមិនឃើញទំព័រនេះទេ",
+    "en": "Page not found"
+  },
+  "backHome": {
+    "km": "ត្រឡប់ទៅទំព័រដើម",
+    "en": "Back to home"
+  },
+  "approachSteps": {
+    "why": {
+      "km": "ហេតុអ្វី",
+      "en": "Why"
+    },
+    "what": {
+      "km": "អ្វី",
+      "en": "What"
+    },
+    "how": {
+      "km": "របៀប",
+      "en": "How"
+    },
+    "application": {
+      "km": "ការអនុវត្ត",
+      "en": "Application"
+    }
+  },
+  "categories": {
+    "mindset": {
+      "km": "ផ្នត់គំនិត",
+      "en": "Mindset"
+    },
+    "study-habits": {
+      "km": "ទម្លាប់រៀន",
+      "en": "Study habits"
+    },
+    "reflection": {
+      "km": "ការឆ្លុះបញ្ចាំង",
+      "en": "Reflection"
+    }
+  },
+  "resourceTypes": {
+    "pdf": {
+      "km": "PDF",
+      "en": "PDF"
+    },
+    "google-doc": {
+      "km": "Google Doc",
+      "en": "Google Doc"
+    },
+    "worksheet": {
+      "km": "សន្លឹកកិច្ចការ",
+      "en": "Worksheet"
+    },
+    "link": {
+      "km": "តំណ",
+      "en": "Link"
+    }
+  },
+  "roles": {
+    "coordinator": {
+      "km": "អ្នកសម្របសម្រួលគម្រោង",
+      "en": "Project coordinator"
+    },
+    "writer": {
+      "km": "អ្នកសរសេរខ្លឹមសារ",
+      "en": "Content writer"
+    },
+    "researcher": {
+      "km": "អ្នកស្រាវជ្រាវ",
+      "en": "Researcher"
+    },
+    "creative": {
+      "km": "ក្រុមច្នៃប្រឌិត៖ ស្តូរីប៊ត និងរូបភាព",
+      "en": "Creative (storyboard and visuals)"
+    },
+    "community": {
+      "km": "សហគមន៍ និងបណ្ដាញសង្គម",
+      "en": "Community and social media"
+    },
+    "mentor": {
+      "km": "អ្នកណែនាំ",
+      "en": "Mentor"
+    }
+  },
+  "feedback": {
+    "button": {
+      "km": "ផ្ដល់មតិយោបល់",
+      "en": "Leave feedback"
+    },
+    "title": {
+      "km": "មតិយោបល់របស់ក្រុមស្ថាបនិក",
+      "en": "Founding team feedback"
+    },
+    "intro": {
+      "km": "តើអ្វីដែលល្អ? តើអ្នកចង់ផ្លាស់ប្ដូរអ្វី? ចម្លង ឬទាញយកកំណត់ចំណាំ ដើម្បីចែករំលែកជាមួយក្រុម។",
+      "en": "What feels right? What would you change? Copy or download your notes to share with the team."
+    },
+    "label": {
+      "km": "កំណត់ចំណាំរបស់អ្នក",
+      "en": "Your notes"
+    },
+    "copy": {
+      "km": "ចម្លងកំណត់ចំណាំ",
+      "en": "Copy notes"
+    },
+    "copied": {
+      "km": "បានចម្លង។",
+      "en": "Copied."
+    },
+    "copyFailed": {
+      "km": "សូមជ្រើសអត្ថបទ ហើយចម្លង។",
+      "en": "Select the text and copy it."
+    },
+    "download": {
+      "km": "ទាញយកកំណត់ចំណាំ",
+      "en": "Download notes"
+    },
+    "close": {
+      "km": "បិទ",
+      "en": "Close"
+    }
+  }
+}

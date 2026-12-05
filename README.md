@@ -1,55 +1,56 @@
 # Learn Differently | រៀនបែបថ្មី
 
-**Rethink how you learn.** The website for Learn Differently, a free, independent educational project for language learners in Cambodia.
+The website for Learn Differently, a free, Khmer-led English-learning project. A team of university students makes one video a month, plus short articles and free resources.
 
-It follows the student platform blueprint: a learner goes from an episode to its practice activity in one tap, compares their answer with an example, and finds their work again in My progress. No accounts: progress is saved in the visitor's browser (`localStorage`) only.
+Khmer is the default (`/`); English is under `/en/`.
 
-## Pages
+**The team edits content at `/admin/`** (Decap CMS, GitHub login). Step-by-step guide: [`content/README.md`](content/README.md).
 
-| Page | File |
+## Build
+
+Needs Node.js 18 or newer. There are no dependencies to install.
+
+```bash
+node build.mjs            # or: npm run build   -> writes the site to dist/
+node build.mjs --serve    # or: npm start       -> build, then preview at http://localhost:8080
+```
+
+Optional environment variables:
+
+| Variable | Use |
 | --- | --- |
-| Home and Discover | `index.html` |
-| Episode 01, with English and Khmer transcripts | `episode-01.html` |
-| Practice activities list | `practice-hub.html` |
-| Practice (write → compare → finish) | `practice.html?a=<activity-id>` |
-| My progress | `progress.html` |
-| About, corrections and privacy | `about.html` |
+| `SITE_URL` | The live address, e.g. `https://example.org`. Used for share previews, `hreflang` and `sitemap.xml`. Falls back to `url` in `content/settings.json`, then to Netlify's `URL`. |
+| `BASE_PATH` | A sub-folder, e.g. `/LearnDifferently` for a GitHub Pages project site. |
 
-## Editing
+## Files
 
-The pages at the repo root are generated. Edit the files in `src/`, then rebuild:
-
-```bash
-python3 build.py
+```
+content/                 all text as JSON: settings, ui labels, and one file per episode, article, resource and team member
+admin/                   Decap CMS (index.html loads it; config.yml defines the forms)
+content/README.md        step-by-step guide for the student team
+templates/               page templates used by build.mjs (layout, pages, helpers)
+assets/css/site.css      all styles
+assets/js/site.js        language preference, lite YouTube embed, feedback dialog
+assets/images/           images (WebP); a "-480" copy is used as a small variant when present
+assets/fonts/            self-hosted Kantumruy Pro (Khmer) and Plus Jakarta Sans (Latin), woff2
+build.mjs                the build script
+archive/                 the original prototype, unchanged
 ```
 
-- `src/partials/head.html` / `foot.html`: shared header, navigation and footer
-- `src/pages/*.html`: the body of each page (the first two comment lines set its title and description)
-- `assets/css/style.css`: brand colours and type (Editorial Red, Paper Ivory, Soft Blue, Ink Black; Plus Jakarta Sans and Kantumruy Pro)
-- `assets/js/app.js`: activities (`ACTIVITIES`), practice flow, past-tense hints, progress
+Pages are plain HTML and work without JavaScript. The only `localStorage` key is `ld.lang` (the chosen language). The feedback dialog keeps notes in `sessionStorage` for the current tab, and only appears while `site.preview` is `true`.
 
-### Publishing the EP01 video
+## Content manager (one-time setup)
 
-When EP01 is on YouTube, put its video ID in `src/pages/episode-01.html`:
+`/admin/` runs [Decap CMS](https://decapcms.org) with the GitHub backend. Each editor signs in with their own GitHub account and needs write access to this repository. Netlify's free OAuth service handles the login:
 
-```html
-<div class="video-frame" data-youtube-id="VIDEO_ID">
-```
+1. GitHub → Settings → Developer settings → OAuth Apps → New OAuth App. Homepage URL: the site address. Authorization callback URL: `https://api.netlify.com/auth/done`. Create a client secret.
+2. Netlify → the site → Project configuration (older accounts: Site configuration) → Access & security → OAuth → Install provider → GitHub, and paste the Client ID and secret.
+3. Invite each student: repository → Settings → Collaborators → Add people (role: Write).
 
-then run `python3 build.py`. The video embeds with captions on.
+Publishing in the CMS commits to `main`, which triggers a Netlify build.
 
-### Adding an activity
+## Deploy
 
-Add an object to `ACTIVITIES` in `assets/js/app.js`. It appears on the Home page, the practice list and My progress automatically.
+**Netlify (current):** `netlify.toml` runs `node build.mjs` and publishes `dist/`. Every push to `main` deploys.
 
-## Running locally
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open http://localhost:8000.
-
-## Deploying
-
-It's a plain static site with no build step on the server. Netlify deploys the `main` branch using `netlify.toml` (publish directory: the repository root). Run `python3 build.py` and commit the generated pages before pushing.
+**GitHub Pages (optional):** `.github/workflows/deploy.yml` builds on every push and pull request. To deploy to Pages instead of Netlify, turn on Pages (Settings → Pages → Source: GitHub Actions) and add the repository variables `DEPLOY_TO_PAGES=true`, plus `SITE_URL` and `BASE_PATH` if needed.

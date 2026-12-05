@@ -1,0 +1,49 @@
+{
+  "preview": true,
+  "name": "Learn Differently",
+  "url": "",
+  "headline": {
+    "km": "",
+    "en": "Use the English you already know."
+  },
+  "tagline": {
+    "km": "",
+    "en": "Short videos that turn what you studied into something you can say in real life."
+  },
+  "mission": {
+    "km": [
+      "យើងជាច្រើននាក់រៀនភាសាច្រើនឆ្នាំ ប៉ុន្តែនៅតែស្ទាក់ស្ទើរពេលត្រូវប្រើវា។ ជារឿយៗ បញ្ហាមិនមែននៅត្រង់ការខិតខំទេ គឺនៅត្រង់របៀបដែលយើងត្រូវបានបង្រៀនឱ្យរៀន។ Learn Differently ពន្យល់ជាភាសាខ្មែរ អំពីរបៀបដែលការរៀនដំណើរការ និងរបៀបបញ្ចូលវាទៅក្នុងជីវិតប្រចាំថ្ងៃ។"
+    ],
+    "en": [
+      "Many of us study a language for years and still freeze when we need to use it. Often the problem isn’t effort, it’s how we were taught to learn. Learn Differently explains, in Khmer, how learning works and how to build it into everyday life."
+    ]
+  },
+  "approach": {
+    "why": {
+      "km": "ហេតុអ្វីការរៀនហាក់ដូចជាជាប់គាំង។",
+      "en": "Why learning feels stuck, and how to think about it."
+    },
+    "what": {
+      "km": "អ្វីដែលគួរហាត់មុន។",
+      "en": "What to practise first."
+    },
+    "how": {
+      "km": "របៀបហាត់ជាជំហានតូចៗប្រចាំថ្ងៃ។",
+      "en": "How to practise in small daily steps."
+    },
+    "application": {
+      "km": "ប្រើវាក្នុងការសន្ទនាពិត។",
+      "en": "Using it in real conversations."
+    }
+  },
+  "studentLed": {
+    "km": "",
+    "en": ""
+  },
+  "social": {
+    "youtube": "",
+    "facebook": "",
+    "tiktok": ""
+  },
+  "contactEmail": ""
+}
