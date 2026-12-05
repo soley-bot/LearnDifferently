@@ -1,0 +1,11 @@
+{
+  "name": "learn-differently",
+  "private": true,
+  "type": "module",
+  "description": "Learn Differently website. No dependencies: build with Node 18 or newer.",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs --serve"
+  }
+}
