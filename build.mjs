@@ -15,6 +15,7 @@ import { mkdirSync, rmSync, writeFileSync, cpSync, existsSync, readFileSync, sta
 import { join, dirname, extname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createServer } from "node:http";
+import { createHash } from "node:crypto";
 import { createContext, LANGS, plain, has } from "./templates/helpers.mjs";
 import { layout, socialLinks } from "./templates/layout.mjs";
 import * as P from "./templates/pages.mjs";
@@ -90,6 +91,8 @@ writeFileSync(join(out, "site.webmanifest"), JSON.stringify({
 
 const ctx = createContext({ content, root, base, siteUrl: origin });
 ctx.socialLinks = socialLinks(ctx);
+// Short content hash added to the CSS and JS links (?v=...), so a new deploy never pairs new HTML with a cached old stylesheet.
+ctx.assetVersion = createHash("sha1").update(readFileSync(join(root, "assets/css/site.css"))).update(readFileSync(join(root, "assets/js/site.js"))).digest("hex").slice(0, 10);
 const u = ctx.u;
 const pages = [];
 
