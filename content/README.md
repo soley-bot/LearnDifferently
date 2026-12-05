@@ -34,7 +34,7 @@ The easiest way is the **content manager** at **`/admin/`** on the website (for 
 ## Add an article
 
 1. Open **Articles** and press **New Article**.
-2. Fill in the **page address** (small letters and dashes, like `why-mistakes-help`), **category**, **date**, **author**, an optional **image** (4:3 WebP, under 120 KB), **title**, **summary** and **text**.
+2. Fill in the **page address** (small letters and dashes, like `why-mistakes-help`), **category**, **date**, **author**, **title**, **summary** and **text**. For an illustrated article, choose the 1600 × 900 WebP header and its 1200 × 630 JPEG social crop from `assets/images/articles/<page-address>/`. Each file should be under 250 KB. Add a description in both languages and leave **Needs review** checked until Soley has checked the Khmer.
 3. Press **Publish**. Newest articles appear first. An article with no text yet is not shown.
 
 ## Add a resource
