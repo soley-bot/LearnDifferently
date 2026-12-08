@@ -16,15 +16,13 @@
   --btn:#bd2624;--btn-hover:#92211f;
   --panel:#f1ebe2;--line:#c9c0b5;--card:#fffdf8;
   --focus:#1557a4;
-  /* Soft Blue from the brand guidelines: --blue for small labels, --blue-soft for quiet panels. */
-  --blue:#a9c5e8;--blue-soft:#e7eef6;
 }
 /* Dark theme: follows the device setting, unless the visitor picked a theme
    with the header switch (html[data-theme], saved as localStorage "ld.theme"). */
 :root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark;--bg:#1b1917;--ink:#f1ebe2;--muted:#b9ada2;--red:#ff6a5c;--panel:#26231f;--line:#4a443e;--card:#221f1c;--focus:#8ab8f0;--blue:#2f4763;--blue-soft:#1f2832}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1b1917;--ink:#f1ebe2;--muted:#b9ada2;--red:#ff6a5c;--panel:#26231f;--line:#4a443e;--card:#221f1c;--focus:#8ab8f0}
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme=light]){--bg:#1b1917;--ink:#f1ebe2;--muted:#b9ada2;--red:#ff6a5c;--panel:#26231f;--line:#4a443e;--card:#221f1c;--focus:#8ab8f0;--blue:#2f4763;--blue-soft:#1f2832}
+  :root:not([data-theme=light]){--bg:#1b1917;--ink:#f1ebe2;--muted:#b9ada2;--red:#ff6a5c;--panel:#26231f;--line:#4a443e;--card:#221f1c;--focus:#8ab8f0}
 }
 
 *,*::before,*::after{box-sizing:border-box;min-width:0}
@@ -91,15 +89,14 @@ main:focus{outline:none}
 .lead{font-size:clamp(1.05rem,1.4vw,1.25rem);max-width:44ch}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
 .band{padding-block:clamp(28px,4vw,56px);border-top:1px solid var(--line)}
-.band.soft{background:var(--blue-soft)}
-.upnext{background:var(--blue-soft);border-radius:10px;padding:20px 22px;margin-top:16px;max-width:560px}
+.upnext{background:var(--panel);border-radius:10px;padding:20px 22px;margin-top:16px;max-width:560px}
 .upnext h3{font-size:1.35rem}
 .upnext h3 a{text-decoration:none}
 .upnext h3 a:hover{text-decoration:underline}
 .upnext p{margin:0}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,4vw,48px);align-items:start}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;list-style:none;padding:0;margin:18px 0 0}
-.steps li{background:var(--blue-soft);border-radius:8px;padding:18px}
+.steps li{background:var(--panel);border-radius:8px;padding:18px}
 .steps b{display:block;font-size:1.15rem;margin-bottom:4px}
 
 /* Cards */
@@ -112,7 +109,8 @@ main:focus{outline:none}
 .card h3 a::after{content:"";position:absolute;inset:0}
 .card h3 a:focus-visible{outline:none}
 .card:has(h3 a:focus-visible){outline:3px solid var(--focus);outline-offset:3px}
-.card small,.pill{display:inline-block;background:var(--blue);color:var(--ink);border-radius:4px;padding:2px 8px;font-weight:700;font-size:.8rem}
+.card small{color:var(--red);font-weight:700;font-size:.85rem}
+.pill{display:inline-block;border:1px solid var(--line);color:var(--muted);border-radius:4px;padding:1px 8px;font-weight:700;font-size:.8rem}
 .card p{margin:.4em 0;color:var(--muted)}
 .meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--muted);font-size:.9rem;margin:.2em 0}
 .tag{display:inline-block;background:var(--ink);color:var(--bg);border-radius:4px;padding:2px 8px;font-size:.8rem;font-weight:700}
@@ -155,7 +153,7 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
 .team{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:16px}
 .member{border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;gap:12px;align-items:center;background:var(--card)}
 .member img,.av{flex:none;width:48px;height:48px;border-radius:50%;object-fit:cover}
-.av{background:var(--blue-soft);display:grid;place-items:center;font-weight:800;color:var(--red)}
+.av{background:var(--panel);display:grid;place-items:center;font-weight:800;color:var(--red)}
 .member b{display:block}
 .links{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:12px 0 0}
 

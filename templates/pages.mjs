@@ -112,7 +112,7 @@ export function homePage(ctx, lang) {
   html += start ? articleBand + videoBand : videoBand + articleBand;
   if (res) {
     html += `
-<section class="band soft"><div class="wrap split">
+<section class="band"><div class="wrap split">
   <div>
     <h2 class="eyebrow">${esc(u("freeResource", lang))}</h2>
     <h3 style="font-size:clamp(1.5rem,2.6vw,2.1rem)">${text(res.title, lang, { label: true })}</h3>
