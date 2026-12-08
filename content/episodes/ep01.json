@@ -7,16 +7,24 @@
   "lengthMinutes": null,
   "thumbnail": "/assets/images/ld-hero.webp",
   "title": {
-    "km": "",
-    "en": ""
+    "km": "សាកខ្លួនឯង កុំអានឡើងវិញ",
+    "en": "Test yourself instead of rereading"
   },
   "summary": {
-    "km": "",
-    "en": ""
+    "km": "ហេតុអ្វីការអានឡើងវិញធ្វើឱ្យយើងគិតថាចេះ តែដល់ថ្ងៃប្រឡងបែរជាភ្លេច និងវិធីក្រដាសទទេ ដែលជួយឱ្យចាំបានយូរ។",
+    "en": "Why rereading makes you feel ready but fades by exam day, and the blank page method that helps you remember."
   },
   "keyIdea": {
-    "km": [],
-    "en": []
+    "km": [
+      "ការអានឡើងវិញ ធ្វើឱ្យយើងមានអារម្មណ៍ថាចេះ ព្រោះពាក្យទាំងនោះស្គាល់ភ្នែក។ តែការស្គាល់ មិនមែនជាការចេះទេ។ ការស្គាល់ទំព័រមួយ ខុសពីការឆ្លើយបានដោយខ្លួនឯង។",
+      "ក្នុងការពិសោធន៍ជាច្រើនតាំងពីឆ្នាំ ២០០៦ មក និស្សិតដែលបិទសៀវភៅ ហើយសរសេរអ្វីដែលខ្លួនចាំ បានចាំច្រើនជាងក្រុមដែលអានឡើងវិញ នៅមួយសប្ដាហ៍ក្រោយ។",
+      "យប់នេះ សាកវិធីក្រដាសទទេ។ រៀនមួយផ្នែកម្ដង បិទសៀវភៅ សរសេរអ្វីទាំងអស់ដែលអ្នកចាំរយៈពេលប្រាំនាទី រួចបើកផ្ទៀងផ្ទាត់ ហើយរៀនឡើងវិញតែផ្នែកដែលភ្លេច។"
+    ],
+    "en": [
+      "Rereading feels good because the words become familiar. But familiar is not the same as known. Recognising a page is different from producing the answer yourself.",
+      "In experiments since 2006, students who closed the book and wrote down what they remembered recalled more a week later than students who read the text again.",
+      "Try the blank page method tonight. Study one section once, close the book, write everything you remember for five minutes, then check and restudy only what you missed."
+    ]
   },
   "transcript": {
     "km": "",
