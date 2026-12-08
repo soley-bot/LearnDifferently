@@ -1,0 +1,34 @@
+{
+  "slug": "after-this-i-will-study",
+  "category": "study-habits",
+  "date": "2026-12-08",
+  "author": "",
+  "image": "/assets/images/articles/if-then.webp",
+  "title": {
+    "km": "បន្ទាប់ពីនេះ ខ្ញុំនឹងរៀន៖ ផែនការ «បើ...នោះ»",
+    "en": "After this, I will study: if-then plans"
+  },
+  "summary": {
+    "km": "កំណត់ឱ្យច្បាស់ថាពេលណា និងនៅឯណា នោះអ្នកទំនងជាធ្វើវាច្រើនជាង។",
+    "en": "Decide exactly when and where, and you are far more likely to do it."
+  },
+  "body": {
+    "km": [
+      "ស្រីនាងមានផែនការមួយ៖ «សប្ដាហ៍នេះខ្ញុំនឹងរៀនឱ្យច្រើន»។ ដល់ថ្ងៃសុក្រ នាងមិនទាន់បានបើកកំណត់ត្រាម្ដងណាទេ។ ថ្នាក់បន្ថែម ការងារនៅហាងមីងរបស់នាង និងការធ្វើដំណើរវែងទៅផ្ទះ បានស៊ីពេលទំនេររបស់នាងអស់។",
+      "«រៀនឱ្យច្រើន» គឺជាបំណងប្រាថ្នា មិនមែនជាផែនការទេ។ វាមិនប្រាប់ថាពេលណា នៅឯណា ឬរៀនអ្វីទេ។ ដូច្នេះវារង់ចាំពេលទំនេរ ហើយពេលទំនេរកម្រមកដល់ណាស់។",
+      "ផែនការដែលកំណត់សញ្ញាចាប់ផ្ដើមមួយ មានប្រសិទ្ធភាពជាងច្រើន។ អ្នកចិត្តវិទ្យាហៅវាថាផែនការ «បើ...នោះ»៖ «បន្ទាប់ពី X ខ្ញុំនឹងធ្វើ Y នៅ Z»។ ការពិនិត្យការសិក្សាចំនួន ៩៤ បានរកឃើញថា អ្នកដែលធ្វើផែនការបែបនេះ ទំនងជាសម្រេចគោលដៅបានច្រើនជាងអ្នកដែលគ្រាន់តែកំណត់គោលដៅ (Gollwitzer & Sheeran, 2006)។",
+      "សញ្ញាចាប់ផ្ដើមគួរតែជាអ្វីដែលកើតឡើងរួចហើយរៀងរាល់ថ្ងៃ។ ឧទាហរណ៍៖ «បន្ទាប់ពីខ្ញុំមកដល់ផ្ទះពីថ្នាក់ពេលល្ងាច ខ្ញុំនឹងរៀនកាតពាក្យដប់សន្លឹកនៅតុបាយ»។ ឬ៖ «បន្ទាប់ពីអាហារថ្ងៃត្រង់ថ្ងៃសៅរ៍ ខ្ញុំនឹងធ្វើលំហាត់គណិតប្រាំម្ដងទៀត»។",
+      "សាកល្បងនេះ៖ សរសេរប្រយោគមួយឥឡូវនេះ។ បន្ទាប់ពី ___ ខ្ញុំនឹង ___ នៅ ___។ រក្សាវាឱ្យតូចល្មមដែលអ្នកអាចធ្វើបាន សូម្បីតែនៅថ្ងៃដែលអស់កម្លាំង។",
+      "ប្រភព៖ Gollwitzer & Sheeran (2006)។"
+    ],
+    "en": [
+      "Sreyneang has a plan: “I will study more this week.” By Friday she has not opened her notes once. Extra class, work at her aunt’s shop and the long ride home ate every free hour.",
+      "“Study more” is a wish, not a plan. It does not say when, where or what. So it waits for free time, and free time rarely comes.",
+      "A plan that names a cue works much better. Psychologists call it an if-then plan: “After X, I will Y at Z.” A review of 94 studies found that people who made plans like this were much more likely to reach their goals than people who only set the goal (Gollwitzer & Sheeran, 2006).",
+      "The cue should be something that already happens every day. For example: “After I get home from evening class, I will do ten flashcards at the kitchen table.” Or: “After lunch on Saturday, I will redo five maths problems.”",
+      "Try this: write one sentence now. After ___, I will ___ at ___. Keep it small enough that you could do it on a tired day.",
+      "Source: Gollwitzer & Sheeran (2006), Advances in Experimental Social Psychology."
+    ]
+  },
+  "needsReview": true
+}
