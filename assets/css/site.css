@@ -49,8 +49,7 @@ img{max-width:100%;height:auto}
 .cta:hover{background:var(--btn-hover)}
 .ghost{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:6px;padding:8px 16px;font:inherit;cursor:pointer;text-decoration:none}
 .ghost:hover{border-color:var(--red)}
-.eyebrow{display:flex;align-items:center;gap:10px;font-size:.85rem;font-weight:700;color:var(--red);margin:0}
-.eyebrow::before{content:"";width:28px;border-top:3px solid var(--red)}
+.eyebrow{font-size:.85rem;font-weight:700;color:var(--red);margin:0}
 h2.eyebrow{font-size:.95rem;letter-spacing:0;line-height:1.5}
 .note{color:var(--muted);font-size:.9rem}
 .only{display:inline-block;vertical-align:middle;margin-inline-start:8px;padding:1px 8px;border:1px solid var(--line);border-radius:4px;font-size:.75rem;font-weight:700;letter-spacing:0;line-height:1.6;color:var(--muted);font-family:"Kantumruy Pro","Plus Jakarta Sans",system-ui,sans-serif}
