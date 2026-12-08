@@ -1,0 +1,34 @@
+{
+  "slug": "write-down-your-progress",
+  "category": "reflection",
+  "date": "2026-12-08",
+  "author": "",
+  "image": "/assets/images/articles/progress.webp",
+  "title": {
+    "km": "សរសេរការរីកចម្រើនរបស់អ្នក",
+    "en": "Write down your progress"
+  },
+  "summary": {
+    "km": "ការកត់ត្រាការរីកចម្រើនលើក្រដាស ធ្វើឱ្យអ្នកទំនងជាសម្រេចគោលដៅបានច្រើនជាង។",
+    "en": "Tracking progress on paper makes you more likely to reach a goal."
+  },
+  "body": {
+    "km": [
+      "ណារីចង់បញ្ចប់ការរំលឹកមេរៀនគីមីវិទ្យារបស់នាង មុនការប្រឡងឆមាស។ រៀងរាល់សប្ដាហ៍ នាងមានអារម្មណ៍ថាយឺត ប៉ុន្តែនាងមិនអាចប្រាប់ថាយឺតប៉ុណ្ណាទេ។ គោលដៅនោះស្ថិតនៅក្នុងក្បាលនាង ស្រពិចស្រពិល និងធ្ងន់។",
+      "ការសរសេរការរីកចម្រើនទុក ផ្លាស់ប្ដូររឿងនោះ។ ការពិនិត្យការសិក្សាចំនួន ១៣៨ ដែលមានមនុស្សជិត ២០.០០០ នាក់ បានរកឃើញថា អ្នកដែលតាមដានការរីកចម្រើនឆ្ពោះទៅរកគោលដៅ ទំនងជាសម្រេចវាបានច្រើនជាង។ ឥទ្ធិពលនេះធំជាង នៅពេលការរីកចម្រើនត្រូវបានកត់ត្រាជាលាយលក្ខណ៍អក្សរ ឬចែករំលែកជាមួយអ្នកដទៃ (Harkin et al., 2016)។",
+      "ការតាមដានប្ដូរការព្រួយបារម្ភដែលស្រពិចស្រពិល ទៅជាលេខដែលអ្នកអាចមើលឃើញ។ វាក៏បង្ហាញអ្នកពីជោគជ័យតូចៗដែលងាយនឹងមើលរំលង៖ ការបញ្ចប់បីជំពូក គឺជាការរីកចម្រើនពិតប្រាកដ ទោះបីនៅសល់ដប់ជំពូកទៀតក៏ដោយ។",
+      "អ្នកមិនត្រូវការកម្មវិធីទេ។ ទំព័រមួយក្នុងសៀវភៅកត់ត្រា ដែលមានថ្ងៃនៃសប្ដាហ៍ និងមួយបន្ទាត់សម្រាប់វគ្គរៀននីមួយៗ គឺគ្រប់គ្រាន់ហើយ។ មិត្តរៀនម្នាក់ដែលអ្នកផ្ញើរូបថតទៅរៀងរាល់ថ្ងៃអាទិត្យ ធ្វើឱ្យវាកាន់តែខ្លាំង។",
+      "សាកល្បងនេះ៖ គូរតារាងសាមញ្ញមួយថ្ងៃនេះ ដោយដាក់គោលដៅរបស់អ្នកនៅខាងលើ និងមួយជួរសម្រាប់មួយថ្ងៃ។ ក្រោយវគ្គរៀននីមួយៗ សរសេរអ្វីដែលអ្នកបានធ្វើក្នុងមួយបន្ទាត់ខ្លី។ នៅចុងសប្ដាហ៍ សូមមើលទំព័រទាំងមូល។",
+      "ប្រភព៖ Harkin et al. (2016)។"
+    ],
+    "en": [
+      "Nary wants to finish her chemistry revision before the semester exam. Every week she feels behind, but she cannot say by how much. The goal sits in her head, vague and heavy.",
+      "Writing progress down changes that. A review of 138 studies with nearly 20,000 people found that people who monitored their progress toward a goal were more likely to reach it. The effect was bigger when progress was physically recorded, or shared with someone else (Harkin et al., 2016).",
+      "Tracking turns a vague worry into something you can see. It also shows you small wins that are easy to miss: three chapters done is real progress, even if ten remain.",
+      "You do not need an app. A page in your notebook with the days of the week and one line per study session is enough. A study partner you send a photo to each Sunday makes it even stronger.",
+      "Try this: draw a simple table today with your goal at the top and one row per day. After each study session, write what you did in one short line. At the end of the week, look at the whole page.",
+      "Source: Harkin et al. (2016), Psychological Bulletin."
+    ]
+  },
+  "needsReview": true
+}

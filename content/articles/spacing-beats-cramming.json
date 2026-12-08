@@ -1,0 +1,36 @@
+{
+  "slug": "spacing-beats-cramming",
+  "category": "study-habits",
+  "date": "2026-12-08",
+  "author": "",
+  "image": "/assets/images/articles/spacing.webp",
+  "title": {
+    "km": "ការរៀនបំបែកពេល ល្អជាងការរៀនប្រញាប់ប្រញាល់",
+    "en": "Spacing beats cramming"
+  },
+  "summary": {
+    "km": "ម៉ោងរៀនដដែល បើបំបែកជាច្រើនថ្ងៃ នឹងចាំបានយូរជាងច្រើន។",
+    "en": "The same hours, spread over days, are remembered much longer."
+  },
+  "body": {
+    "km": [
+      "វណ្ណា និងមករា ម្នាក់ៗមានពេលប្រាំមួយម៉ោងដើម្បីរៀនសម្រាប់ការប្រឡងប្រវត្តិវិទ្យា។ វណ្ណារៀនប្រាំមួយម៉ោងនៅយប់មុនការប្រឡង។ មករារៀនពីរម៉ោងនៅថ្ងៃច័ន្ទ ពីរម៉ោងនៅថ្ងៃពុធ និងពីរម៉ោងនៅថ្ងៃសុក្រ។",
+      "នៅថ្ងៃប្រឡង ពួកគេអាចទទួលបានពិន្ទុប្រហាក់ប្រហែលគ្នា។ មួយសប្ដាហ៍ក្រោយមក មករានឹងចាំបានច្រើនជាង។",
+      "នេះគឺជាការរកឃើញដែលគួរឱ្យទុកចិត្តបំផុតមួយក្នុងវិទ្យាសាស្ត្រនៃការរៀន។ ការពិនិត្យការពិសោធន៍ចំនួន ៣១៧ បានរកឃើញថា ការរៀនបំបែកពេលល្អជាងការរៀនទាំងអស់ក្នុងពេលតែមួយ សម្រាប់ការចងចាំរយៈពេលវែង (Cepeda et al., 2006)។ ការពិនិត្យវិធីរៀនដ៏សំខាន់មួយបានចាត់ទុកការរៀនបំបែកពេល ជាបច្ចេកទេសមួយក្នុងចំណោមបច្ចេកទេសតែពីរដែលមានប្រយោជន៍ខ្ពស់សម្រាប់សិស្ស (Dunlosky et al., 2013)។",
+      "ហេតុអ្វី? ពេលអ្នកត្រឡប់មកវិញក្រោយពីឈប់មួយរយៈ អ្នកបានភ្លេចបន្តិច ហើយការនឹកវាឡើងវិញត្រូវការការខិតខំ។ ការខិតខំនោះធ្វើឱ្យការចងចាំរឹងមាំ។ ការរៀនប្រញាប់ប្រញាល់មានអារម្មណ៍ថាមានផលិតភាព ព្រោះអ្វីៗនៅថ្មីៗ ប៉ុន្តែថ្មីមិនដូចគ្នានឹងស្ថិតស្ថេរទេ។",
+      "ថ្នាក់បន្ថែមបន្ថែមម៉ោង ប៉ុន្តែមិនចាំបាច់បំបែកពេលទេ។ អ្វីដែលសំខាន់គឺពេលណាអ្នកត្រឡប់មករៀនមេរៀននោះវិញ។",
+      "សាកល្បងនេះ៖ យកពេលរៀនដែលអ្នកគ្រោងសម្រាប់មុខវិជ្ជាមួយនៅសប្ដាហ៍នេះ ហើយបំបែកវាជាវគ្គខ្លីៗបី នៅថ្ងៃផ្សេងៗគ្នា។ នៅវគ្គនីមួយៗ ចាប់ផ្ដើមដោយនឹកពីអ្វីដែលអ្នកបានរៀនលើកមុន មុនពេលបើកកំណត់ត្រា។",
+      "ប្រភព៖ Cepeda et al. (2006); Dunlosky et al. (2013)។"
+    ],
+    "en": [
+      "Vanna and Makara each have six hours to study for a history test. Vanna studies for six hours the night before. Makara studies for two hours on Monday, two on Wednesday and two on Friday.",
+      "On test day they might score about the same. A week later, Makara will remember much more.",
+      "This is one of the most reliable findings in learning science. A review of 317 experiments found that spreading study out beats doing it all at once for long-term memory (Cepeda et al., 2006). A major review of study methods rated spacing one of only two techniques with high usefulness for students (Dunlosky et al., 2013).",
+      "Why? When you come back after a gap, you have forgotten a little, and pulling it back takes effort. That effort strengthens the memory. Cramming feels productive because everything is fresh, but fresh is not the same as lasting.",
+      "Extra classes add hours, but not necessarily spacing. What matters is when you return to the material.",
+      "Try this: take the study time you planned for one subject this week and split it into three short sessions on different days. In each session, start by recalling what you did last time before you open your notes.",
+      "Sources: Cepeda et al. (2006), Psychological Bulletin. Dunlosky et al. (2013), Psychological Science in the Public Interest."
+    ]
+  },
+  "needsReview": true
+}

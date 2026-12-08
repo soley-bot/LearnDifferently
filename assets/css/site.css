@@ -49,8 +49,7 @@ img{max-width:100%;height:auto}
 .cta:hover{background:var(--btn-hover)}
 .ghost{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:6px;padding:8px 16px;font:inherit;cursor:pointer;text-decoration:none}
 .ghost:hover{border-color:var(--red)}
-.eyebrow{display:flex;align-items:center;gap:10px;font-size:.85rem;font-weight:700;color:var(--red);margin:0}
-.eyebrow::before{content:"";width:28px;border-top:3px solid var(--red)}
+.eyebrow{font-size:.85rem;font-weight:700;color:var(--red);margin:0}
 h2.eyebrow{font-size:.95rem;letter-spacing:0;line-height:1.5}
 .note{color:var(--muted);font-size:.9rem}
 .only{display:inline-block;vertical-align:middle;margin-inline-start:8px;padding:1px 8px;border:1px solid var(--line);border-radius:4px;font-size:.75rem;font-weight:700;letter-spacing:0;line-height:1.6;color:var(--muted);font-family:"Kantumruy Pro","Plus Jakarta Sans",system-ui,sans-serif}
@@ -89,6 +88,11 @@ main:focus{outline:none}
 .lead{font-size:clamp(1.05rem,1.4vw,1.25rem);max-width:44ch}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
 .band{padding-block:clamp(28px,4vw,56px);border-top:1px solid var(--line)}
+.upnext{background:var(--panel);border-radius:10px;padding:20px 22px;margin-top:16px;max-width:560px}
+.upnext h3{font-size:1.35rem}
+.upnext h3 a{text-decoration:none}
+.upnext h3 a:hover{text-decoration:underline}
+.upnext p{margin:0}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,4vw,48px);align-items:start}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;list-style:none;padding:0;margin:18px 0 0}
 .steps li{background:var(--panel);border-radius:8px;padding:18px}
@@ -105,6 +109,7 @@ main:focus{outline:none}
 .card h3 a:focus-visible{outline:none}
 .card:has(h3 a:focus-visible){outline:3px solid var(--focus);outline-offset:3px}
 .card small{color:var(--red);font-weight:700;font-size:.85rem}
+.pill{display:inline-block;border:1px solid var(--line);color:var(--muted);border-radius:4px;padding:1px 8px;font-weight:700;font-size:.8rem}
 .card p{margin:.4em 0;color:var(--muted)}
 .meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--muted);font-size:.9rem;margin:.2em 0}
 .tag{display:inline-block;background:var(--ink);color:var(--bg);border-radius:4px;padding:2px 8px;font-size:.8rem;font-weight:700}
