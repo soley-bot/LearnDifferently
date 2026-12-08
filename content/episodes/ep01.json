@@ -7,21 +7,23 @@
   "lengthMinutes": null,
   "thumbnail": "/assets/images/ld-hero.webp",
   "title": {
-    "km": "និយាយអំពីថ្ងៃម្សិលមិញរបស់អ្នក",
-    "en": "Talk about your yesterday"
+    "km": "សាកខ្លួនឯង កុំអានឡើងវិញ",
+    "en": "Test yourself instead of rereading"
   },
   "summary": {
-    "km": "ប្រើកាលអតីតដែលអ្នកធ្លាប់រៀន ដើម្បីនិទានរឿងតូចមួយអំពីថ្ងៃរបស់អ្នក។",
-    "en": "Use the past tense you already learned to tell one small story about your day."
+    "km": "ហេតុអ្វីការអានឡើងវិញធ្វើឱ្យយើងគិតថាចេះ តែដល់ថ្ងៃប្រឡងបែរជាភ្លេច និងវិធីក្រដាសទទេ ដែលជួយឱ្យចាំបានយូរ។",
+    "en": "Why rereading makes you feel ready but fades by exam day, and the blank page method that helps you remember."
   },
   "keyIdea": {
     "km": [
-      "យើងភាគច្រើនបានរៀនកាលអតីតនៅសាលា ប៉ុន្តែកម្រប្រើវាក្រៅពីលំហាត់។ វគ្គនេះប្រែក្លាយចំណុចវេយ្យាករណ៍មួយ ទៅជាការសន្ទនាពិតមួយ។",
-      "អ្នកមិនចាំបាច់និយាយប្រយោគល្អឥតខ្ចោះទេ។ អ្នកត្រូវការប្រយោគមួយ ដែលអ្នកអាចនិយាយទៅកាន់នរណាម្នាក់បានថ្ងៃនេះ។"
+      "ការអានឡើងវិញ ធ្វើឱ្យយើងមានអារម្មណ៍ថាចេះ ព្រោះពាក្យទាំងនោះស្គាល់ភ្នែក។ តែការស្គាល់ មិនមែនជាការចេះទេ។ ការស្គាល់ទំព័រមួយ ខុសពីការឆ្លើយបានដោយខ្លួនឯង។",
+      "ក្នុងការពិសោធន៍ជាច្រើនតាំងពីឆ្នាំ ២០០៦ មក និស្សិតដែលបិទសៀវភៅ ហើយសរសេរអ្វីដែលខ្លួនចាំ បានចាំច្រើនជាងក្រុមដែលអានឡើងវិញ នៅមួយសប្ដាហ៍ក្រោយ។",
+      "យប់នេះ សាកវិធីក្រដាសទទេ។ រៀនមួយផ្នែកម្ដង បិទសៀវភៅ សរសេរអ្វីទាំងអស់ដែលអ្នកចាំរយៈពេលប្រាំនាទី រួចបើកផ្ទៀងផ្ទាត់ ហើយរៀនឡើងវិញតែផ្នែកដែលភ្លេច។"
     ],
     "en": [
-      "Most of us learned the past tense in school, but we rarely use it outside a worksheet. This episode turns one grammar point into one real conversation.",
-      "You don’t need perfect sentences. You need one sentence you can actually say to someone today."
+      "Rereading feels good because the words become familiar. But familiar is not the same as known. Recognising a page is different from producing the answer yourself.",
+      "In experiments since 2006, students who closed the book and wrote down what they remembered recalled more a week later than students who read the text again.",
+      "Try the blank page method tonight. Study one section once, close the book, write everything you remember for five minutes, then check and restudy only what you missed."
     ]
   },
   "transcript": {
