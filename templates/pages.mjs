@@ -56,6 +56,17 @@ function articleCard(ctx, a, lang) {
 </article>`;
 }
 
+// A video that is not out yet: a quiet text panel, so the home page does not repeat the hero image.
+function upNext(ctx, ep, lang) {
+  const { esc, u, url, text, has, fmtMonth } = ctx;
+  const month = fmtMonth(ep.releaseMonth, lang);
+  return `<div class="upnext">
+    <div class="tag-line"><span class="tag" lang="en">${epLabel(ep)}</span><span class="pill">${esc(u("comingSoon", lang))}</span></div>
+    <h3><a href="${url(lang, `/videos/${ep.id}/`)}">${has(ep.title) ? text(ep.title, lang, { label: true }) : esc(u("comingSoon", lang))}</a></h3>
+    ${month ? `<p class="note">${month}</p>` : ""}
+  </div>`;
+}
+
 // ---------- Pages ----------
 
 export function homePage(ctx, lang) {
@@ -86,7 +97,7 @@ export function homePage(ctx, lang) {
     ? `
 <section class="band"><div class="wrap">
   <h2 class="eyebrow">${esc(u(epLive ? "latestVideo" : "nextVideo", lang))}</h2>
-  <div class="cards">${episodeCard(ctx, ep, lang)}</div>
+  ${epLive ? `<div class="cards">${episodeCard(ctx, ep, lang)}</div>` : upNext(ctx, ep, lang)}
 </div></section>`
     : "";
   // Articles come first while the first video is still coming soon.
@@ -101,7 +112,7 @@ export function homePage(ctx, lang) {
   html += start ? articleBand + videoBand : videoBand + articleBand;
   if (res) {
     html += `
-<section class="band"><div class="wrap split">
+<section class="band soft"><div class="wrap split">
   <div>
     <h2 class="eyebrow">${esc(u("freeResource", lang))}</h2>
     <h3 style="font-size:clamp(1.5rem,2.6vw,2.1rem)">${text(res.title, lang, { label: true })}</h3>
