@@ -1,0 +1,34 @@
+{
+  "slug": "close-the-book-and-test-yourself",
+  "category": "study-habits",
+  "date": "2026-12-08",
+  "author": "",
+  "image": "/assets/images/articles/test-yourself.webp",
+  "title": {
+    "km": "បិទសៀវភៅ ហើយសាកល្បងខ្លួនឯង",
+    "en": "Close the book and test yourself"
+  },
+  "summary": {
+    "km": "ការព្យាយាមនឹកចម្លើយពីការចងចាំ បង្រៀនយើងច្រើនជាងការអានម្ដងទៀត។",
+    "en": "Pulling an answer out of memory teaches you more than reading it again."
+  },
+  "body": {
+    "km": [
+      "យប់មុនថ្ងៃប្រឡង វិសាលអានកំណត់ត្រារបស់គាត់ជាលើកទីបី។ ទំព័រទាំងនោះមើលទៅធ្លាប់ស្គាល់ ដូច្នេះគាត់គិតថាខ្លួនត្រៀមរួចហើយ។ ព្រឹកឡើង គាត់ភ្លេចអស់ពាក់កណ្ដាល។",
+      "ការអានម្ដងទៀតមើលទៅដូចជាការរៀន ប៉ុន្តែភាគច្រើនវាគ្រាន់តែជាការស្គាល់ឡើងវិញប៉ុណ្ណោះ។ ក្នុងការសិក្សាដ៏ល្បីមួយ សិស្សដែលហាត់នឹកឡើងវិញនូវអត្ថបទ ចាំបានច្រើនជាងសិស្សដែលអានម្ដងទៀតក្រោយមួយសប្ដាហ៍ ទោះបីអ្នកអានម្ដងទៀតមានទំនុកចិត្តជាងក៏ដោយ (Roediger & Karpicke, 2006)។ ការពិនិត្យលទ្ធផលរាប់រយក៏រកឃើញដូចគ្នា៖ ការសាកល្បងខ្លួនឯងល្អជាងការអានដដែលម្ដងទៀត (Adesope et al., 2017)។",
+      "មូលហេតុគឺសាមញ្ញ។ ក្នុងការប្រឡង អ្នកត្រូវទាញចម្លើយចេញពីការចងចាំ។ ការសាកល្បងខ្លួនឯងគឺហាត់រឿងនោះផ្ទាល់។ ការអានម្ដងទៀតគឺហាត់រឿងផ្សេង៖ ការស្គាល់ទំព័រដែលធ្លាប់ឃើញ។",
+      "អ្នកមិនត្រូវការកម្មវិធី ឬលុយទេ។ សាកវិធីក្រដាសទទេ៖ បិទសៀវភៅ យកក្រដាសទទេមួយសន្លឹក ហើយសរសេរអ្វីៗទាំងអស់ដែលអ្នកចាំអំពីប្រធានបទមួយ រយៈពេលប្រាំនាទី។ បន្ទាប់មកបើកសៀវភៅ ហើយពិនិត្យមើលអ្វីដែលអ្នកខ្វះ។ រៀនតែចំណុចដែលខ្វះ ហើយធ្វើម្ដងទៀតនៅថ្ងៃស្អែក។",
+      "វានឹងពិបាកជាងការអានម្ដងទៀត។ ការខិតខំនោះហើយ គឺជាការរៀន។",
+      "ប្រភព៖ Roediger & Karpicke (2006); Adesope, Trevisan & Sundararajan (2017)។"
+    ],
+    "en": [
+      "The night before an exam, Visal reads his notes for the third time. The pages feel familiar now, so he feels ready. The next morning, half of it is gone.",
+      "Reading again feels like studying, but it is mostly recognising. In one well-known study, students who practised recalling a text remembered more a week later than students who reread it, even though the rereaders felt more confident (Roediger & Karpicke, 2006). A review of hundreds of results found the same pattern: testing yourself beats studying the same material again (Adesope et al., 2017).",
+      "The reason is simple. In the exam you have to pull answers out of your memory. Self-testing practises exactly that. Rereading practises something else: recognising a page you have seen before.",
+      "You need no app and no money. Try the blank page method: close the book, take a blank sheet, and write everything you remember about one topic for five minutes. Then open the book and check what you missed. Study only the gaps, and do it again tomorrow.",
+      "It will feel harder than rereading. That effort is the learning.",
+      "Sources: Roediger & Karpicke (2006), Psychological Science. Adesope, Trevisan & Sundararajan (2017), Review of Educational Research."
+    ]
+  },
+  "needsReview": true
+}
