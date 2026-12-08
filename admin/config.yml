@@ -114,7 +114,9 @@ collections:
           - { label: Reflection, value: reflection }
       - { label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { label: Author, name: author, widget: string, required: false }
-      - { label: "Image (4:3 WebP, under 120 KB)", name: image, widget: image, required: false }
+      - { label: "Header image (1600 × 900 WebP, under 250 KB)", name: image, widget: image, required: false }
+      - { label: "Social preview (1200 × 630 JPEG, under 250 KB)", name: socialImage, widget: image, required: false }
+      - { label: "Image description", name: imageAlt, widget: object, fields: *line, required: false, hint: "Describe what is visible in both crops. Ask Soley to check the Khmer." }
       - { label: Title, name: title, widget: object, fields: *line }
       - { label: One-line summary, name: summary, widget: object, fields: *shorttext }
       - { label: Text, name: body, widget: object, fields: *paragraphs }
@@ -194,6 +196,7 @@ collections:
           - { label: "Site address (e.g. https://learndifferently.org, no slash at the end)", name: url, widget: string, required: false }
           - { label: Home page headline, name: headline, widget: object, fields: *line }
           - { label: Home page tagline, name: tagline, widget: object, fields: *shorttext }
+          - { label: "Start here article (shown on the home page until the first video is out)", name: startHere, widget: relation, collection: articles, value_field: slug, search_fields: [slug, title.en, title.km], display_fields: ["{{slug}}"], required: false }
           - { label: "Mission (About page, 2 or 3 short paragraphs)", name: mission, widget: object, fields: *paragraphs }
           - label: "Our approach (About page, one line each)"
             name: approach

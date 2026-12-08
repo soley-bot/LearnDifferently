@@ -15,6 +15,7 @@ import { mkdirSync, rmSync, writeFileSync, cpSync, existsSync, readFileSync, sta
 import { join, dirname, extname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createServer } from "node:http";
+import { createHash } from "node:crypto";
 import { createContext, LANGS, plain, has } from "./templates/helpers.mjs";
 import { layout, socialLinks } from "./templates/layout.mjs";
 import * as P from "./templates/pages.mjs";
@@ -55,6 +56,7 @@ for (const a of content.articles) {
   if (!content.ui.categories?.[a.category]) problems.push(`Article "${a.slug}": unknown category "${a.category}".`);
   if (!has(a.body)) warnings.push(`Article "${a.slug}" has no text yet, so it is not shown.`);
   if (a.image && !existsSync(join(root, a.image))) warnings.push(`Article "${a.slug}": image not found: ${a.image}`);
+  if (a.socialImage && !existsSync(join(root, a.socialImage))) warnings.push(`Article "${a.slug}": social image not found: ${a.socialImage}`);
 }
 for (const m of content.team) {
   if (!content.ui.roles?.[m.role]) problems.push(`Team member "${m.name}": unknown role "${m.role}".`);
@@ -89,7 +91,11 @@ writeFileSync(join(out, "site.webmanifest"), JSON.stringify({
 }, null, 2) + "\n");
 
 const ctx = createContext({ content, root, base, siteUrl: origin });
+// A PR's new share images are available on its preview before they exist on the live site.
+ctx.socialImageOrigin = trim(process.env.CONTEXT === "deploy-preview" && process.env.DEPLOY_PRIME_URL) || origin;
 ctx.socialLinks = socialLinks(ctx);
+// Short content hash added to the CSS and JS links (?v=...), so a new deploy never pairs new HTML with a cached old stylesheet.
+ctx.assetVersion = createHash("sha1").update(readFileSync(join(root, "assets/css/site.css"))).update(readFileSync(join(root, "assets/js/site.js"))).digest("hex").slice(0, 10);
 const u = ctx.u;
 const pages = [];
 
@@ -140,6 +146,8 @@ for (const lang of LANGS) {
       title: plain(a.title, lang),
       description: short(plain(a.summary, lang) || plain(a.body, lang)),
       ogType: "article",
+      ogImage: ctx.exists(a.socialImage) ? a.socialImage : "",
+      ogImageAlt: plain(a.imageAlt, lang),
       body: P.articlePage(ctx, a, lang)
     });
   }

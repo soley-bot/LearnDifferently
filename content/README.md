@@ -34,7 +34,7 @@ The easiest way is the **content manager** at **`/admin/`** on the website (for 
 ## Add an article
 
 1. Open **Articles** and press **New Article**.
-2. Fill in the **page address** (small letters and dashes, like `why-mistakes-help`), **category**, **date**, **author**, an optional **image** (4:3 WebP, under 120 KB), **title**, **summary** and **text**.
+2. Fill in the **page address** (small letters and dashes, like `why-mistakes-help`), **category**, **date**, **author**, **title**, **summary** and **text**. For an illustrated article, choose the 1600 × 900 WebP header and its 1200 × 630 JPEG social crop from `assets/images/articles/<page-address>/`. Each file should be under 250 KB. Add a description in both languages and leave **Needs review** checked until Soley has checked the Khmer.
 3. Press **Publish**. Newest articles appear first. An article with no text yet is not shown.
 
 ## Add a resource
@@ -47,7 +47,7 @@ Open **Team**. Fill in the **first name**, **role** and an optional square **pho
 
 ## Home page, About page and links
 
-Open **Site settings**. Here you can change the headline and tagline, the mission and "Our approach" lines, the social media links and the contact email. Empty links are hidden.
+Open **Site settings**. Here you can change the headline and tagline, the mission and "Our approach" lines, the social media links and the contact email. Empty links are hidden. You can also pick the **Start here** article: until the first video is out, the home page button and the first article card point to it.
 
 ## Going live for real
 

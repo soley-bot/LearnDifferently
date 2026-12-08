@@ -45,6 +45,18 @@
     "km": "មើលវីដេអូចុងក្រោយ",
     "en": "Watch the latest video"
   },
+  "startHere": {
+    "km": "ចាប់ផ្តើមនៅទីនេះ",
+    "en": "Start here"
+  },
+  "startReading": {
+    "km": "ចាប់ផ្តើមអាន",
+    "en": "Start reading"
+  },
+  "nextVideo": {
+    "km": "វីដេអូបន្ទាប់",
+    "en": "Next video"
+  },
   "latestVideo": {
     "km": "វីដេអូថ្មីបំផុត",
     "en": "Latest video"
@@ -166,15 +178,33 @@
   "categories": {
     "mindset": {
       "km": "ផ្នត់គំនិត",
-      "en": "Mindset"
+      "en": "Mindset",
+      "image": "/assets/images/categories/mindset/header.webp",
+      "socialImage": "/assets/images/categories/mindset/social.jpg",
+      "imageAlt": {
+        "km": "និស្សិតម្នាក់លើកដៃម្ខាងពេលនិយាយ ហើយដាក់ដៃម្ខាងទៀតលើសៀវភៅ។ មិត្តរួមថ្នាក់ដែលអង្គុយទល់មុខកំពុងស្ដាប់នាង។",
+        "en": "A student gestures with one hand, the other resting on a notebook, while a classmate listens across the desks."
+      }
     },
     "study-habits": {
       "km": "ទម្លាប់រៀន",
-      "en": "Study habits"
+      "en": "Study habits",
+      "image": "/assets/images/categories/study-habits/header.webp",
+      "socialImage": "/assets/images/categories/study-habits/social.jpg",
+      "imageAlt": {
+        "km": "ក្រោមពន្លឺចង្កៀងលើតុ និស្សិតម្នាក់កំពុងគូររូបពែងដែលដាក់នៅក្បែរសៀវភៅគំនូររបស់គាត់។",
+        "en": "Under a desk lamp, a student draws the cup sitting beside his sketchbook."
+      }
     },
     "reflection": {
       "km": "ការឆ្លុះបញ្ចាំង",
-      "en": "Reflection"
+      "en": "Reflection",
+      "image": "/assets/images/categories/reflection/header.webp",
+      "socialImage": "/assets/images/categories/reflection/social.jpg",
+      "imageAlt": {
+        "km": "និស្សិតម្នាក់ពាក់កាសមានខ្សែ ហើយមើលរលកសំឡេងលើអេក្រង់ទូរសព្ទ។ រូបគំនូរតូបផ្សារមួយដាក់នៅក្បែរនាង។",
+        "en": "A student wearing a wired earbud looks at the sound wave on her phone. A sketch of a market stall rests beside her."
+      }
     }
   },
   "resourceTypes": {

@@ -46,7 +46,7 @@ function episodeCard(ctx, ep, lang, { lazy = true } = {}) {
 function articleCard(ctx, a, lang) {
   const { esc, u, url, img, text, has } = ctx;
   return `<article class="card">
-  ${img(a.image, { alt: "", sizes: "(max-width: 760px) 100vw, 400px" })}
+  ${img(a.image, { alt: ctx.plain(a.imageAlt, lang), cls: "article-image", sizes: "(max-width: 760px) 100vw, 400px" })}
   <div class="body">
     <small>${esc(u("categories." + a.category, lang))}</small>
     <h3><a href="${url(lang, `/articles/${a.slug}/`)}">${text(a.title, lang, { label: true })}</a></h3>
@@ -54,6 +54,17 @@ function articleCard(ctx, a, lang) {
     <div class="meta"><span>${num(readingMinutes(ctx, a, lang), lang)} ${esc(u("minRead", lang))}</span></div>
   </div>
 </article>`;
+}
+
+// A video that is not out yet: a quiet text panel, so the home page does not repeat the hero image.
+function upNext(ctx, ep, lang) {
+  const { esc, u, url, text, has, fmtMonth } = ctx;
+  const month = fmtMonth(ep.releaseMonth, lang);
+  return `<div class="upnext">
+    <div class="tag-line"><span class="tag" lang="en">${epLabel(ep)}</span><span class="pill">${esc(u("comingSoon", lang))}</span></div>
+    <h3><a href="${url(lang, `/videos/${ep.id}/`)}">${has(ep.title) ? text(ep.title, lang, { label: true }) : esc(u("comingSoon", lang))}</a></h3>
+    ${month ? `<p class="note">${month}</p>` : ""}
+  </div>`;
 }
 
 // ---------- Pages ----------
@@ -65,31 +76,40 @@ export function homePage(ctx, lang) {
   const arts = publishedArticles(ctx).slice(0, 3);
   const res = content.resources.find((r) => has(r.title));
   const social = ctx.socialLinks;
+  // Until a video is out, the hero points to one "start here" article (settings.startHere, or the newest one).
+  const epLive = ep && ep.status === "published" && ep.youtubeId;
+  const allArts = publishedArticles(ctx);
+  const start = epLive ? null : allArts.find((a) => a.slug === site.startHere) || allArts[0];
+  const cta = start
+    ? `<a class="cta" href="${url(lang, `/articles/${start.slug}/`)}">${esc(u("startHere", lang))}</a>`
+    : ep ? `<a class="cta" href="${url(lang, `/videos/${ep.id}/`)}">${esc(u("watchLatest", lang))}</a>` : "";
 
   let html = `<section class="wrap hero">
   <div>
     <h1>${has(site.headline) ? text(site.headline, lang, { label: true }) : esc(site.name)}</h1>
     ${has(site.tagline) ? `<p class="lead">${text(site.tagline, lang)}</p>` : ""}
-    ${ep ? `<div class="actions"><a class="cta" href="${url(lang, `/videos/${ep.id}/`)}">${esc(u("watchLatest", lang))}</a></div>` : ""}
+    ${cta ? `<div class="actions">${cta}</div>` : ""}
   </div>
   <div>${img("assets/images/ld-hero.webp", { alt: "", lazy: false, priority: true })}</div>
 </section>`;
 
-  if (ep) {
-    html += `
+  const videoBand = ep
+    ? `
 <section class="band"><div class="wrap">
-  <h2 class="eyebrow">${esc(u("latestVideo", lang))}</h2>
-  <div class="cards">${episodeCard(ctx, ep, lang)}</div>
-</div></section>`;
-  }
-  if (arts.length) {
-    html += `
+  <h2 class="eyebrow">${esc(u(epLive ? "latestVideo" : "nextVideo", lang))}</h2>
+  ${epLive ? `<div class="cards">${episodeCard(ctx, ep, lang)}</div>` : upNext(ctx, ep, lang)}
+</div></section>`
+    : "";
+  // Articles come first while the first video is still coming soon.
+  const articleBand = arts.length
+    ? `
 <section class="band"><div class="wrap">
-  <h2 class="eyebrow">${esc(u("latestArticles", lang))}</h2>
-  <div class="cards">${arts.map((a) => articleCard(ctx, a, lang)).join("\n")}</div>
+  <h2 class="eyebrow">${esc(u(start ? "startReading" : "latestArticles", lang))}</h2>
+  <div class="cards">${(start ? [start, ...arts.filter((a) => a !== start)].slice(0, 3) : arts).map((a) => articleCard(ctx, a, lang)).join("\n")}</div>
   <p><a class="back" href="${url(lang, "/articles/")}">${esc(u("allArticles", lang))} →</a></p>
-</div></section>`;
-  }
+</div></section>`
+    : "";
+  html += start ? articleBand + videoBand : videoBand + articleBand;
   if (res) {
     html += `
 <section class="band"><div class="wrap split">
@@ -184,7 +204,7 @@ export function articlePage(ctx, a, lang) {
   <h1>${text(a.title, lang, { label: true })}</h1>
   <p class="meta">${meta.map((m) => `<span>${m}</span>`).join("")}</p>
   ${has(a.summary) ? `<p class="lead">${text(a.summary, lang)}</p>` : ""}
-  ${img(a.image, { alt: "", cls: "art", lazy: false, sizes: "(max-width: 760px) 100vw, 760px" })}
+  ${img(a.image, { alt: ctx.plain(a.imageAlt, lang), cls: "art", lazy: false, sizes: "(max-width: 760px) 100vw, 760px" })}
   ${paras(a.body, lang)}
 </article>`;
 }

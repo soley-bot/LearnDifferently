@@ -1,0 +1,34 @@
+{
+  "slug": "ask-for-feedback-you-can-use",
+  "category": "reflection",
+  "date": "2026-12-08",
+  "author": "",
+  "image": "/assets/images/articles/feedback.webp",
+  "title": {
+    "km": "សុំមតិកែលម្អដែលអ្នកអាចប្រើបាន",
+    "en": "Ask for feedback you can use"
+  },
+  "summary": {
+    "km": "មតិកែលម្អល្អ និយាយពីកិច្ចការ និងជំហានបន្ទាប់ មិនមែនពីខ្លួនអ្នកទេ។",
+    "en": "Good feedback is about the task and the next step, not about you."
+  },
+  "body": {
+    "km": [
+      "អត្ថបទតែងសេចក្ដីរបស់គឹមហេងត្រូវបានប្រគល់មកវិញ ដោយមានពាក្យតែមួយនៅខាងលើ៖ «ខ្សោយ»។ គាត់មានអារម្មណ៍មិនល្អពេញមួយល្ងាច ប៉ុន្តែគាត់មិនដឹងថាត្រូវកែអ្វីទេ។",
+      "មតិកែលម្អមិនតែងតែជួយទេ។ ការពិនិត្យលទ្ធផលធំមួយចំនួន ៦០៧ បានរកឃើញថា ជាមធ្យមមតិកែលម្អជួយឱ្យការងារប្រសើរឡើង ប៉ុន្តែក្នុងករណីច្រើនជាងមួយភាគបី វាធ្វើឱ្យការងារកាន់តែអាក្រក់ ជាពិសេសនៅពេលវាចង្អុលទៅមនុស្ស ជំនួសឱ្យកិច្ចការ (Kluger & DeNisi, 1996)។ «ខ្សោយ» គឺនិយាយពីគឹមហេង មិនមែនពីអត្ថបទទេ។",
+      "មតិកែលម្អដែលមានប្រយោជន៍ ឆ្លើយសំណួរបី៖ តើខ្ញុំកំពុងទៅណា? តើខ្ញុំកំពុងធ្វើបានយ៉ាងដូចម្ដេច? តើខ្ញុំគួរធ្វើអ្វីបន្ទាប់? (Hattie & Timperley, 2007)។",
+      "ក្នុងថ្នាក់ធំៗ គ្រូកម្រមានពេលសរសេរមតិវែងៗ ហើយការសួរដោយផ្ទាល់អាចមានអារម្មណ៍មិនស្រួល។ ដូច្នេះ សូមសួរសំណួរតូចមួយ និងជាក់លាក់ ជំនួសឱ្យ «តើវាល្អទេ?»។ ឧទាហរណ៍៖ «តើកថាខណ្ឌណាខ្សោយជាងគេ ហើយអ្វីនឹងធ្វើឱ្យវាខ្លាំងជាងនេះ?» មិត្តរួមថ្នាក់ក៏អាចឆ្លើយសំណួរនោះបានដែរ។",
+      "សាកល្បងនេះ៖ លើកក្រោយពេលអ្នកប្រគល់កិច្ចការ ឬទទួលវាមកវិញ សូមសួរមនុស្សម្នាក់នូវសំណួរជាក់លាក់មួយអំពីជំហានបន្ទាប់។ សរសេរចម្លើយទុកមុនពេលអ្នកភ្លេច។",
+      "ប្រភព៖ Kluger & DeNisi (1996); Hattie & Timperley (2007)។"
+    ],
+    "en": [
+      "Kimheng’s essay comes back with one word at the top: “Weak.” He feels bad for an evening, but he has no idea what to change.",
+      "Feedback does not always help. A large review of 607 results found that feedback improved performance on average, but in over a third of cases it made performance worse, especially when it pointed at the person instead of the task (Kluger & DeNisi, 1996). “Weak” is about Kimheng. It is not about the essay.",
+      "Useful feedback answers three questions: Where am I going? How am I doing? What should I do next? (Hattie & Timperley, 2007).",
+      "In big classes, teachers rarely have time for long comments, and asking directly can feel uncomfortable. So ask a small, specific question instead of “Is it good?”. For example: “Which paragraph is the weakest, and what would make it stronger?” A classmate can answer that too.",
+      "Try this: next time you hand in work or get it back, ask one person one specific question about the next step. Write the answer down before you forget it.",
+      "Sources: Kluger & DeNisi (1996), Psychological Bulletin. Hattie & Timperley (2007), Review of Educational Research."
+    ]
+  },
+  "needsReview": true
+}

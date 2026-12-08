@@ -35,6 +35,7 @@ assets/images/           images (WebP); a "-480" copy is used as a small variant
 assets/brand/            the Red sun logo: logo.svg, logo-dark.svg (for dark backgrounds), mark.svg (square/round mark)
 assets/icons/            favicon (SVG + ICO), app and home-screen icons; regenerate with `node tools/make-icons.mjs <mark.svg>`
 tools/make-icons.mjs     makes the PNG/ICO icons from the square logo mark (needs Playwright; not part of the build)
+tools/make-pdf.mjs       prints an HTML file to an A4 PDF, e.g. the Seven-Day Experiment from tools/seven-day-experiment.html (needs Playwright)
 assets/fonts/            self-hosted Kantumruy Pro (Khmer) and Plus Jakarta Sans (Latin), woff2
 build.mjs                the build script
 archive/                 the original prototype, unchanged
