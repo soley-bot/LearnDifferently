@@ -12,11 +12,12 @@
   },
   "mission": {
     "km": [
-      "តើអ្នកប្រើភាសាអង់គ្លេសនៅក្រៅថ្នាក់យ៉ាងដូចម្តេច? រៀនបែបថ្មី ជាគម្រោងអប់រំឯករាជ្យ និងឥតគិតថ្លៃសម្រាប់អ្នករៀនភាសានៅកម្ពុជា។"
+      "រៀនបែបថ្មី ជាគម្រោងអប់រំឯករាជ្យ និងឥតគិតថ្លៃ សម្រាប់សិស្ស និងនិស្សិតនៅកម្ពុជា។",
+      "បេសកកម្មរបស់យើង គឺជួយអ្នករៀនកម្ពុជាឱ្យគិតឡើងវិញអំពីរបៀបរៀន កសាងទម្លាប់សិក្សាដែលអាចរក្សាបាន និងឆ្លុះបញ្ចាំងពីការរីកចម្រើនរបស់ខ្លួន ក្នុងគ្រប់មុខវិជ្ជា។"
     ],
     "en": [
-      "How do you use English outside class? Learn Differently is a free, independent project for language learners in Cambodia.",
-      "Our mission is to help Cambodian learners rethink how they learn, build study habits they can keep and reflect on their progress, then apply this through meaningful use of English."
+      "Learn Differently is a free, independent project for students in Cambodia.",
+      "Our mission is to help Cambodian learners rethink how they learn, build study habits they can keep and reflect on their progress, in any subject."
     ]
   },
   "approach": {
@@ -33,8 +34,8 @@
       "en": "How to practise in small daily steps."
     },
     "application": {
-      "km": "ប្រើវាក្នុងការសន្ទនាពិត។",
-      "en": "Using it in real conversations."
+      "km": "យកវាទៅប្រើក្នុងការសិក្សាពិតរបស់អ្នក។",
+      "en": "Using it in your own studies."
     }
   },
   "studentLed": {
