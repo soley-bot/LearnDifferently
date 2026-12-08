@@ -1,0 +1,34 @@
+{
+  "slug": "feeling-like-you-know-it",
+  "category": "reflection",
+  "date": "2026-12-08",
+  "author": "",
+  "image": "/assets/images/articles/feeling-you-know-it.webp",
+  "title": {
+    "km": "អារម្មណ៍ថាចេះ មិនមែនមានន័យថាចេះពិតទេ",
+    "en": "Feeling like you know it is not knowing it"
+  },
+  "summary": {
+    "km": "ទំព័រដែលធ្លាប់ស្គាល់អាចបោកយើង។ ការពិនិត្យមួយនាទីប្រាប់យើងថាយើងចេះអ្វីពិតប្រាកដ។",
+    "en": "Familiar pages can fool you. A one-minute check tells you what you really know."
+  },
+  "body": {
+    "km": [
+      "ដារាបញ្ចប់ការរៀនមួយវគ្គ ហើយរាប់៖ អានបានម្ភៃទំព័រ។ គាត់មានអារម្មណ៍ថាថ្ងៃនេះល្អ។ ប៉ុន្តែចំនួនទំព័រដែលបានអាន វាស់ការអាន មិនមែនវាស់ការរៀនទេ។",
+      "អ្នកស្រាវជ្រាវបានរកឃើញថា អ្នករៀនជារឿយៗវាយតម្លៃខុសថាវិធីរៀនណាមានប្រសិទ្ធភាព។ យើងចូលចិត្តវិធីដែលមានអារម្មណ៍ស្រួល ដូចជាការអានម្ដងទៀត ព្រោះភាពស្រួលនោះធ្វើឱ្យយើងគិតថាកំពុងរីកចម្រើន (Bjork, Dunlosky & Kornell, 2013)។ ក្នុងការសិក្សាមួយ អ្នករៀនភាគច្រើនជឿថាការរៀនច្រើនក្នុងពេលតែមួយបានជួយពួកគេច្រើនជាង ខណៈដែលការរៀនបំបែកជាច្រើនដងពិតជាមានប្រសិទ្ធភាពជាង (Kornell & Bjork, 2008)។",
+      "ដូច្នេះ អារម្មណ៍ថា «ខ្ញុំចេះហើយ» មិនមែនជាភស្តុតាងល្អទេ។ អ្នកត្រូវការការពិនិត្យខ្លីមួយពីខាងក្រៅ។",
+      "នេះជាការពិនិត្យមួយនាទី។ នៅចុងវគ្គរៀន សូមបិទកំណត់ត្រា ហើយឆ្លើយសំណួរពីរ៖ តើគំនិតសំខាន់ៗបីនៃថ្ងៃនេះជាអ្វី? តើមួយណាដែលខ្ញុំអាចពន្យល់ឱ្យមិត្តភក្តិស្តាប់ដោយមិនមើល? មុនពេលពិនិត្យ សូមដាក់ពិន្ទុថាអ្នកប្រាកដប៉ុណ្ណា ពី ១ ដល់ ៥។ បន្ទាប់មកប្រៀបធៀបចម្លើយរបស់អ្នកជាមួយកំណត់ត្រា។",
+      "បើអ្នកប្រាកដ ប៉ុន្តែឆ្លើយខុស នោះជាព័ត៌មានមានប្រយោជន៍ មិនមែនជាការបរាជ័យទេ។ វាប្រាប់អ្នកច្បាស់ថាត្រូវរៀនអ្វីនៅថ្ងៃស្អែក។",
+      "ប្រភព៖ Bjork, Dunlosky & Kornell (2013); Kornell & Bjork (2008)។"
+    ],
+    "en": [
+      "Dara finishes a study session and counts: twenty pages covered. It feels like a good day. But pages covered measures reading, not learning.",
+      "Researchers have found that learners often misjudge which study methods work. We prefer methods that feel smooth, like rereading, because smooth feels like progress (Bjork, Dunlosky & Kornell, 2013). In one study, most learners believed studying everything in one block had helped them more, when spreading the study out had actually worked better (Kornell & Bjork, 2008).",
+      "So the feeling “I know this” is not good evidence. You need a quick outside check.",
+      "Here is a one-minute check. At the end of a session, close your notes and answer two questions: What are the three main ideas from today? Which one could I explain to a friend without looking? Before you check, rate how sure you are from 1 to 5. Then compare your answers with your notes.",
+      "If you were sure and wrong, that is useful news, not a failure. It tells you exactly what to study tomorrow.",
+      "Sources: Bjork, Dunlosky & Kornell (2013), Annual Review of Psychology. Kornell & Bjork (2008), Psychological Science."
+    ]
+  },
+  "needsReview": true
+}

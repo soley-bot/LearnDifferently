@@ -1,0 +1,34 @@
+{
+  "slug": "your-phone-and-your-studies",
+  "category": "study-habits",
+  "date": "2026-12-08",
+  "author": "",
+  "image": "/assets/images/articles/phone.webp",
+  "title": {
+    "km": "ទូរស័ព្ទ និងការរៀនរបស់អ្នក៖ អ្វីដែលភស្តុតាងបង្ហាញ",
+    "en": "Your phone and your studies: what the evidence says"
+  },
+  "summary": {
+    "km": "ការហាមទូរស័ព្ទមិនមែនជាចម្លើយទេ។ ការរៀបចំវាឱ្យបានល្អប្រហែលជាចម្លើយ។",
+    "en": "Banning the phone is not the answer. Setting it up well might be."
+  },
+  "body": {
+    "km": [
+      "សម្រាប់សុខា ទូរស័ព្ទគឺជាទាំងបញ្ហា និងដំណោះស្រាយ។ ឯកសារ PDF សៀវភៅ ក្រុមជជែកថ្នាក់ និងវចនានុក្រមរបស់គាត់ សុទ្ធតែនៅក្នុងនោះ។ TikTok និង Facebook ក៏នៅទីនោះដែរ។ ដំបូន្មាន «គ្រាន់តែដាក់វាចោល» មិនមែនជាការពិតទេ។",
+      "និយាយឱ្យត្រង់ ភស្តុតាងលើរឿងនេះមានភាពចម្រុះ។ ការសិក្សាឆ្នាំ ២០១៧ ដែលគេចែករំលែកច្រើនបានអះអាងថា គ្រាន់តែមានទូរស័ព្ទនៅលើតុ ក៏បន្ថយសមត្ថភាពគិតរបស់អ្នកដែរ (Ward et al., 2017) ប៉ុន្តែការសិក្សាក្រោយមកមិនអាចទទួលបានលទ្ធផលដូចគ្នាទេ (Ruiz Pardo & Minda, 2022)។ ការសិក្សាលើសិស្ស ១.២២៧ នាក់ក្នុងសាលា ៣០ នៅចក្រភពអង់គ្លេស បានរកឃើញថា ច្បាប់ហាមទូរស័ព្ទតឹងរ៉ឹងតែម្យ៉ាង មិនទាក់ទងនឹងពិន្ទុល្អជាងទេ ខណៈដែលពេលវេលាប្រើទូរស័ព្ទ និងបណ្ដាញសង្គមកាន់តែច្រើន ទាក់ទងនឹងលទ្ធផលអាក្រក់ជាង (Goodyear et al., 2025)។",
+      "ដូច្នេះបញ្ហាហាក់ដូចជាការរំខាន និងពេលវេលាដែលបាត់បង់ មិនមែនទូរស័ព្ទដែលនៅទីនោះទេ។ នេះចង្អុលទៅរកការរៀបចំ ជាជាងការហាមឃាត់។",
+      "ការផ្លាស់ប្ដូរបីដែលគួរសាកល្បង៖ បិទការជូនដំណឹងពីកម្មវិធីបណ្ដាញសង្គមពេលរៀន។ បង្កើតអេក្រង់ដើមមួយដែលមានតែកម្មវិធីសម្រាប់រៀន។ ប្រើកម្មវិធីកំណត់ម៉ោង៖ រៀន ២៥ នាទី បន្ទាប់មកពិនិត្យសារ ៥ នាទី។",
+      "សាកល្បងរយៈពេលមួយសប្ដាហ៍ ហើយសង្កេតមើលថាតើវគ្គរៀនរបស់អ្នកយូរជាងមុន និងស្ងប់ជាងមុនឬទេ។ រក្សាអ្វីដែលជួយ ហើយបោះបង់អ្វីដែលមិនជួយ។",
+      "ប្រភព៖ Ward et al. (2017); Ruiz Pardo & Minda (2022); Goodyear et al. (2025)។"
+    ],
+    "en": [
+      "For Sokha, the phone is the problem and the solution. His textbook PDFs, class group chat and dictionary are on it. So are TikTok and Facebook. “Just put it away” is not realistic advice.",
+      "The evidence here is honestly mixed. A widely shared 2017 study claimed that a phone’s mere presence on the desk lowers your thinking power (Ward et al., 2017), but a later study could not repeat the result (Ruiz Pardo & Minda, 2022). A study of 1,227 students in 30 UK schools found strict school phone rules alone were not linked to better grades, while more total phone and social media time was linked to worse outcomes (Goodyear et al., 2025).",
+      "So the problem seems to be interruptions and lost time, not the phone sitting there. That points to set-up rather than bans.",
+      "Three changes to try: turn off notifications from social apps during study time. Make a home screen with only study apps on it. Use a timer: study for 25 minutes, then check messages for 5.",
+      "Try this for one week and notice whether your study sessions feel longer and calmer. Keep what helps and drop what doesn’t.",
+      "Sources: Ward et al. (2017), Journal of the Association for Consumer Research. Ruiz Pardo & Minda (2022), Acta Psychologica. Goodyear et al. (2025), The Lancet Regional Health – Europe."
+    ]
+  },
+  "needsReview": true
+}
