@@ -114,7 +114,9 @@ collections:
           - { label: Reflection, value: reflection }
       - { label: Date, name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { label: Author, name: author, widget: string, required: false }
-      - { label: "Image (4:3 WebP, under 120 KB)", name: image, widget: image, required: false }
+      - { label: "Header image (1600 × 900 WebP, under 250 KB)", name: image, widget: image, required: false }
+      - { label: "Social preview (1200 × 630 JPEG, under 250 KB)", name: socialImage, widget: image, required: false }
+      - { label: "Image description", name: imageAlt, widget: object, fields: *line, required: false, hint: "Describe what is visible in both crops. Ask Soley to check the Khmer." }
       - { label: Title, name: title, widget: object, fields: *line }
       - { label: One-line summary, name: summary, widget: object, fields: *shorttext }
       - { label: Text, name: body, widget: object, fields: *paragraphs }

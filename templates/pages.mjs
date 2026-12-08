@@ -46,7 +46,7 @@ function episodeCard(ctx, ep, lang, { lazy = true } = {}) {
 function articleCard(ctx, a, lang) {
   const { esc, u, url, img, text, has } = ctx;
   return `<article class="card">
-  ${img(a.image, { alt: "", sizes: "(max-width: 760px) 100vw, 400px" })}
+  ${img(a.image, { alt: ctx.plain(a.imageAlt, lang), cls: "article-image", sizes: "(max-width: 760px) 100vw, 400px" })}
   <div class="body">
     <small>${esc(u("categories." + a.category, lang))}</small>
     <h3><a href="${url(lang, `/articles/${a.slug}/`)}">${text(a.title, lang, { label: true })}</a></h3>
@@ -204,7 +204,7 @@ export function articlePage(ctx, a, lang) {
   <h1>${text(a.title, lang, { label: true })}</h1>
   <p class="meta">${meta.map((m) => `<span>${m}</span>`).join("")}</p>
   ${has(a.summary) ? `<p class="lead">${text(a.summary, lang)}</p>` : ""}
-  ${img(a.image, { alt: "", cls: "art", lazy: false, sizes: "(max-width: 760px) 100vw, 760px" })}
+  ${img(a.image, { alt: ctx.plain(a.imageAlt, lang), cls: "art", lazy: false, sizes: "(max-width: 760px) 100vw, 760px" })}
   ${paras(a.body, lang)}
 </article>`;
 }

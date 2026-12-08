@@ -103,6 +103,7 @@ main:focus{outline:none}
 .card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);position:relative}
 .card:hover:has(a:hover){border-color:var(--red)}
 .card img,.card .thumb-empty{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.card .article-image{aspect-ratio:auto}
 .card .body{padding:14px 16px 18px}
 .card h3 a{text-decoration:none}
 .card h3 a::after{content:"";position:absolute;inset:0}
