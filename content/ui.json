@@ -227,24 +227,24 @@
   },
   "roles": {
     "coordinator": {
-      "km": "អ្នកសម្របសម្រួលគម្រោង",
-      "en": "Project coordinator"
+      "km": "អ្នកសម្របសម្រួល",
+      "en": "Coordinator"
     },
-    "writer": {
-      "km": "អ្នកសរសេរខ្លឹមសារ",
-      "en": "Content writer"
+    "story": {
+      "km": "សាច់រឿង៖ ស្រាវជ្រាវ ស្គ្រីប និងសំឡេង",
+      "en": "Story (research, script and voice)"
     },
-    "researcher": {
-      "km": "អ្នកស្រាវជ្រាវ",
-      "en": "Researcher"
+    "visuals": {
+      "km": "រូបភាព",
+      "en": "Visuals"
     },
-    "creative": {
-      "km": "ក្រុមច្នៃប្រឌិត៖ ស្តូរីប៊ត និងរូបភាព",
-      "en": "Creative (storyboard and visuals)"
+    "edit": {
+      "km": "ការកាត់ត និងសំឡេង",
+      "en": "Edit & sound"
     },
-    "community": {
-      "km": "សហគមន៍ និងបណ្ដាញសង្គម",
-      "en": "Community and social media"
+    "channel": {
+      "km": "ឆានែល និងទស្សនិកជន",
+      "en": "Channel & audience"
     },
     "mentor": {
       "km": "អ្នកណែនាំ",
