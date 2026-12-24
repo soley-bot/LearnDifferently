@@ -1,7 +1,8 @@
 {
-  "preview": true,
+  "preview": false,
   "name": "Learn Differently",
   "url": "https://learndifferently-kh.netlify.app",
+  "appUrl": "https://learn-differently-app.netlify.app",
   "headline": {
     "km": "រៀនបែបថ្មី",
     "en": "Rethink how you learn."
