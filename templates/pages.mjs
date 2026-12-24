@@ -84,11 +84,13 @@ export function homePage(ctx, lang) {
     ? `<a class="cta" href="${url(lang, `/articles/${start.slug}/`)}">${esc(u("startHere", lang))}</a>`
     : ep ? `<a class="cta" href="${url(lang, `/videos/${ep.id}/`)}">${esc(u("watchLatest", lang))}</a>` : "";
 
+  const app = site.appUrl ? `<a class="ghost" href="${esc(site.appUrl)}">${esc(u("openApp", lang))}</a>` : "";
+
   let html = `<section class="wrap hero">
   <div>
     <h1>${has(site.headline) ? text(site.headline, lang, { label: true }) : esc(site.name)}</h1>
     ${has(site.tagline) ? `<p class="lead">${text(site.tagline, lang)}</p>` : ""}
-    ${cta ? `<div class="actions">${cta}</div>` : ""}
+    ${cta || app ? `<div class="actions">${cta}${app}</div>` : ""}
   </div>
   <div>${img("assets/images/ld-hero.webp", { alt: "", lazy: false, priority: true })}</div>
 </section>`;
